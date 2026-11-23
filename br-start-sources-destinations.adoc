@@ -50,6 +50,7 @@ NOTE: 현재 Wasabi는 S3 호환 객체 스토리지 제공업체 중 유일하�
 | AWS의 Cloud Volumes ONTAP  a| 
 * AWS의 Cloud Volumes ONTAP
 * 온프레미스 ONTAP 시스템
+* Amazon FSx for NetApp ONTAP (Kubernetes 워크로드 전용)
 
 | 아마존 S3 
 
@@ -86,7 +87,11 @@ NOTE: 현재 Wasabi는 S3 호환 객체 스토리지 제공업체 중 유일하�
 | Google Cloud NetApp Volumes Flex (Oracle Database 및 VMware 워크로드에만 해당) | Google Cloud NetApp Volumes Flex | 구글 클라우드 스토리지 
 
 
-| Amazon FSx for NetApp ONTAP (Microsoft SQL Server, Oracle Database 및 VMware 워크로드만 해당) | AWS의 Cloud Volumes ONTAP | Amazon S3 (Cloud Volumes ONTAP에서만) 
+| Amazon FSx for NetApp ONTAP (Microsoft SQL Server, Oracle Database, VMware 및 Kubernetes 워크로드만 해당)  a| 
+* AWS의 Cloud Volumes ONTAP
+* 동일하거나 다른 AWS 리전에 있는 Amazon FSx for NetApp ONTAP (Kubernetes 워크로드만 해당)
+
+| Amazon S3 (Cloud Volumes ONTAP에서만 사용 가능하며 Kubernetes 워크로드에서는 사용할 수 없습니다) 
 |===
 
 NOTE: "온프레미스 ONTAP 시스템"에는 FAS, AFF 및 ONTAP Select 시스템이 포함됩니다.

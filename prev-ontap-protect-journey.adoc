@@ -258,7 +258,7 @@ NOTE: Azure에서 백업 대상으로 사용할 컨테이너를 생성할 때 �
 
 이미 콘솔을 사용하여 스토리지를 관리하고 있다면 콘솔 에이전트가 이미 설치되어 있습니다. NetApp Backup and Recovery에서 동일한 콘솔 에이전트를 사용하려는 경우 모든 준비가 완료된 것입니다. 다른 콘솔 에이전트를 사용해야 하는 경우 백업 및 복구 구현을 시작하기 전에 설치하십시오.
 
-NetApp Console 비즈니스 및 보안 요구 사항을 충족하는 방식으로 콘솔을 사용할 수 있도록 다양한 배포 모드를 제공합니다.  _표준 모드_는 콘솔 SaaS 계층을 활용하여 모든 기능을 제공하는 반면, _제한 모드_와 _개인 모드_는 연결 제한이 있는 조직에서 사용할 수 있습니다.
+NetApp Console은 비즈니스 및 보안 요구 사항에 맞춰 Console을 사용할 수 있도록 다양한 배포 모드를 제공합니다. _표준 모드_는 Console SaaS 계층을 사용하여 모든 기능을 제공하며, _제한된 모드_와 _프라이빗 모드_는 연결에 제약이 있는 조직을 위해 제공됩니다.
 
 https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["NetApp Console 배포 모드에 대해 자세히 알아보세요"^].
 
@@ -280,6 +280,8 @@ NetApp Backup and Recovery를 인터넷 연결이 완벽한 사이트(표준 모
 * link:prev-ontap-backup-onprem-storagegrid.html["온프레미스 ONTAP 데이터를 StorageGRID 에 백업"]
 * link:prev-ontap-backup-onprem-ontaps3.html["온프레미스 ONTAP ONTAP S3로 백업"]
 
+
+Azure 중국(21Vianet)의 Azure Blob 스토리지에 백업하려면 Console 에이전트를 표준 모드로 Azure 중국 지역에 배포하십시오. 자세한 내용은 위에 나열된 Azure 백업 절차를 참조하십시오.
 
 
 

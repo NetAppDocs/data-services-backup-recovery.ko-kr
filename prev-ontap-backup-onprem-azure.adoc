@@ -4,7 +4,7 @@ permalink: prev-ontap-backup-onprem-azure.html
 keywords: backing up, back up, backup, backup application data, Amazon Web services, AWS, NetApp Backup and Recovery, Oracle database, Microsoft SQL Server database, SAP HANA database 
 summary: NetApp Backup and Recovery를 사용하여 환경을 준비하고 온프레미스 ONTAP 볼륨의 백업을 Azure Blob Storage로 활성화하십시오. 
 ---
-= NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 데이터를 Azure Blob Storage에 백업
+= NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 데이터를 Azure Blob에 백업합니다
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -59,6 +59,8 @@ Azure VNet이나 온프레미스에 콘솔 에이전트가 이미 배포되어 �
 
 그렇지 않은 경우 해당 위치 중 하나에 콘솔 에이전트를 만들어 ONTAP 데이터를 Azure Blob 저장소에 백업해야 합니다.  다른 클라우드 공급자에 배포된 콘솔 에이전트를 사용할 수 없습니다.
 
+Azure China(21Vianet)의 Azure Blob 스토리지로 백업하려면 콘솔 에이전트를 표준 모드로 Azure China 지역에 배포해야 합니다. 온프레미스, 상용 Azure 지역 또는 Azure Government에 설치한 콘솔 에이전트는 Azure China로 백업할 수 없습니다.
+
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["콘솔 에이전트에 대해 알아보세요"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Azure에 콘솔 에이전트 설치"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-on-prem.html["귀하의 구내에 콘솔 에이전트를 설치하세요"^]
@@ -78,7 +80,7 @@ NetApp Backup and Recovery는 콘솔 에이전트가 클라우드에 배포된 �
 .단계
 . 콘솔 에이전트가 설치된 네트워크에서 다음 연결이 허용되는지 확인하세요.
 +
-** NetApp Backup and Recovery 와 Blob 개체 스토리지에 대한 포트 443을 통한 HTTPS 연결(https://docs.netapp.com/us-en/console-setup-admin/task-set-up-networking-azure.html#endpoints-contacted-for-day-to-day-operations["엔드포인트 목록을 확인하세요"^] )
+** 포트 443을 통한 HTTPS 연결로 NetApp Backup and Recovery 및 Blob 오브젝트 스토리지에 연결합니다 (https://docs.netapp.com/us-en/console-setup-admin/task-set-up-networking-azure.html#endpoints-contacted-for-day-to-day-operations["엔드포인트 목록을 확인하세요"^]). Azure China의 경우, Console 에이전트는  `login.chinacloudapi.cn` 및  `management.chinacloudapi.cn`을(를) 포함하여 `*.chinacloudapi.cn`에도 연결할 수 있어야 합니다.
 ** ONTAP 클러스터 관리 LIF에 대한 포트 443을 통한 HTTPS 연결
 ** NetApp Backup and Recovery Search & Restore가 제대로 작동하려면 콘솔 에이전트와 Azure Synapse SQL 서비스 간의 통신을 위해 포트 1433이 열려 있어야 합니다.
 ** Azure 및 Azure Government 배포에는 추가 인바운드 보안 그룹 규칙이 필요합니다. 보다 https://docs.netapp.com/us-en/console-setup-admin/reference-ports-azure.html["Azure의 콘솔 에이전트에 대한 규칙"^] 자세한 내용은.
@@ -182,7 +184,9 @@ Azure와 콘솔 모두에 대한 라이선스 요구 사항을 확인해야 합�
 
 *지원 지역*
 
-Azure Government 지역을 포함한 모든 지역의 온-프레미스 시스템에서 Azure Blob으로 백업을 만들 수 있습니다.  서비스를 설정할 때 백업을 저장할 지역을 지정합니다.
+온프레미스 시스템의 백업을 모든 Azure 상용 지역 및 Azure 정부 지역의 Azure Blob에 생성할 수 있습니다. 서비스를 설정할 때 백업이 저장될 지역을 지정합니다.
+
+콘솔 에이전트가 Azure 중국 지역에 배포된 경우, Azure 중국(21Vianet) 지역(중국 동부, 중국 동부 2, 중국 동부 3, 중국 북부, 중국 북부 2 및 중국 북부 3)의 Azure Blob에 백업을 생성할 수도 있습니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 엔드포인트를 자동으로 사용하며, 백업 스토리지 계정은 콘솔 에이전트의 지역에 생성됩니다.
 
 
 
@@ -243,9 +247,9 @@ https://docs.netapp.com/us-en/ontap/data-protection/compatible-ontap-versions-sn
 
 다음과 같은 ONTAP 클러스터 네트워킹 요구 사항이 필요합니다.
 
-* ONTAP 클러스터는 백업 및 복원 작업을 위해 클러스터 간 LIF에서 Azure Blob 저장소로 포트 443을 통해 HTTPS 연결을 시작합니다.
+* ONTAP 클러스터는 백업 및 복원 작업을 위해 클러스터 간 LIF에서 Azure Blob storage로 포트 443을 통해 HTTPS 연결을 시작합니다. Azure China의 경우, 클러스터 간 LIF는  `<storage_account>.blob.core.chinacloudapi.cn`에 대해 포트 443을 통한 아웃바운드 액세스가 필요합니다. LIF에 아웃바운드 경로가 없으면 오브젝트 스토어 확인 중에 연결 시간 초과 오류와 함께 백업이 실패합니다.
 +
-ONTAP 객체 스토리지에서 데이터를 읽고 씁니다. 객체 스토리지는 결코 시작되지 않고, 단지 응답만 합니다.
+ONTAP은 오브젝트 스토리지에서 데이터를 읽고 씁니다. 오브젝트 스토리지는 연결을 시작하지 않습니다. 응답만 합니다.
 
 * ONTAP 콘솔 에이전트에서 클러스터 관리 LIF로의 인바운드 연결이 필요합니다.  콘솔 에이전트는 Azure VNet에 상주할 수 있습니다.
 * 백업하려는 볼륨을 호스팅하는 각 ONTAP 노드에는 클러스터 간 LIF가 필요합니다.  LIF는 ONTAP 개체 스토리지에 연결하는 데 사용해야 하는 _IPspace_와 연결되어야 합니다. https://docs.netapp.com/us-en/ontap/networking/standard_properties_of_ipspaces.html["IPspaces에 대해 자세히 알아보세요"^] .
@@ -508,7 +512,7 @@ TIP: 백업을 활성화하기 전에 사용자 정의 정책을 생성하려면
 [[review-your-selections]]
 === 선택 사항을 검토하세요
 
-이는 귀하의 선택 사항을 검토하고 필요한 경우 조정할 수 있는 기회입니다.
+선택 사항을 검토하고 필요한 경우 조정하십시오.
 
 .단계
 . 검토 페이지에서 선택 사항을 검토하세요.

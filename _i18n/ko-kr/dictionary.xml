@@ -349,19 +349,16 @@
   <block id="4e69be20405025b3c646d8500efa2d1b" category="paragraph">AWS에서 콘솔 에이전트를 만드는 방법에 대한 자세한 내용은 다음을 참조하세요.<block ref="faab5e2f0edd338d700e3f66193d79cc" category="inline-link-rx"></block> .</block>
   <block id="1bf8fbc0cb0e033ecf9b07ea0039e165" category="inline-link">NetApp Backup and Recovery 기능 블로그 2023년 5월</block>
   <block id="f0772f99efac13786eabc71ff657227c" category="paragraph">자세한 내용은 블로그 게시물을 참조하세요.<block ref="ca2bde5ba8c2bfa7fcfd262a9ba49b66" category="inline-link-rx"></block> .</block>
-  <block id="02780e379a2dabb98bdc99c7fda3bcea" category="list-text">NetApp Backup and Recovery Microsoft Azure 중국 지역을 지원하지 않습니다.</block>
   <block id="765e34ac1754f1657d34edb386acb690" category="inline-link">Azure에 콘솔 에이전트 설치</block>
   <block id="d13aaa20cb991d422323052ee4f0a476" category="paragraph">Azure에서 콘솔 에이전트를 만드는 방법에 대한 자세한 내용은 다음을 참조하세요.<block ref="da07eca50d6db76a150911ab72473ee2" category="inline-link-rx"></block> .</block>
   <block id="f6cc9ee766f8fd9f53bd87f3caa49fff" category="list-text">NetApp Backup and Recovery FlexCache 볼륨의 백업을 지원하지 않습니다.</block>
   <block id="a8a0607f859b592d67071c436d8a3293" category="section-title">ONTAP 볼륨에 대한 복제 제한</block>
   <block id="a5db9212acd617412153fca9cdf5d9d7" category="inline-link">NetApp Replication</block>
   <block id="7d9b5071b293a2ab2e21750b9effaf27" category="list-text">다음 기능이 지원됩니다.<block ref="356880875ef4bae2b42c114b4a36f64f" category="inline-link-rx"></block> 하지만 NetApp Backup and Recovery 의 복제 기능을 사용하는 경우는 그렇지 않습니다.</block>
-  <block id="27c6b4b9b51b34d742cb3f51782e8bd8" category="list-text">볼륨 A에서 볼륨 B로, 볼륨 B에서 볼륨 C로 복제가 발생하는 계단식 구성은 지원되지 않습니다. 볼륨 A에서 볼륨 B로의 복제는 지원됩니다.</block>
   <block id="ae23bee4c78e8568b6dddf5191feac02" category="list-text">FSx for ONTAP 시스템에서 데이터를 복제하는 기능은 지원되지 않습니다.</block>
   <block id="0c23616cc33d59b54422397ae3ade277" category="list-text">볼륨의 일회성 복제를 생성하는 기능은 지원되지 않습니다.</block>
   <block id="21d64258a41a5b12606a567cacffa6cc" category="list-text">온프레미스 ONTAP 시스템에서 복제를 생성할 때 대상 Cloud Volumes ONTAP 시스템의 ONTAP 버전이 9.8, 9.9 또는 9.11인 경우 미러 볼트 정책만 허용됩니다.</block>
   <block id="9ce8ee2150db1faf27c57c358f33b1a8" category="section-title">ONTAP 볼륨에 대한 객체 백업 제한 사항</block>
-  <block id="baab0bf328a764b384d4ecab2375f4fa" category="list-text">데이터를 백업할 때 NetApp Backup and Recovery NetApp Volume Encryption(NVE)을 유지하지 않습니다.  즉, NVE 볼륨의 암호화된 데이터는 목적지로 전송되는 동안 암호 해독되고 암호화는 유지되지 않습니다.</block>
   <block id="c638f77e97a62d0d11f775816222d62a" category="inline-link">NetApp 볼륨 암호화 구성 개요</block>
   <block id="3553f96cf9281793975488d9cea2ab17" category="paragraph">이러한 암호화 유형에 대한 설명은 다음을 참조하세요.<block ref="4e5be28408ee7dfd001133bf87f0a28f" category="inline-link-rx"></block> .</block>
   <block id="3a3d9f6ee5fa05f3aa042e0258eebf58" category="list-text">볼륨이 정책에 할당되지 않은 상태에서 백업 정책을 생성하거나 편집하는 경우 보관되는 백업 수는 최대 1018개입니다.  정책에 볼륨을 할당한 후 정책을 편집하여 최대 4000개의 백업을 만들 수 있습니다.</block>
@@ -1536,7 +1533,6 @@
   <block id="aeca4594f6e55fcbfbfb9d9afb369365" category="list-text">명령을 클립보드에 복사하려면 *복사* 아이콘을 선택하세요.</block>
   <block id="72d36f035030892bb9ec47d7087d0a31" category="paragraph"><block ref="72d36f035030892bb9ec47d7087d0a31" category="inline-image-macro-rx" type="image"></block></block>
   <block id="455aadf3bd22f71973763b3cdc7db550" category="list-text">지원되는 Azure 지역</block>
-  <block id="79e9b30c82dffd47c798aea3942a38aa" category="list-text">NetApp Backup and Recovery Azure Government 지역을 포함한 모든 Azure 지역에서 지원됩니다.</block>
   <block id="95fa16fe802a71eca4c0ade2049c7325" category="inline-link">저장소 계정 복제 방식 변경</block>
   <block id="0d41426b51861f181e462e3410ed4a2e" category="paragraph">기본적으로 NetApp Backup and Recovery 비용 최적화를 위해 로컬 중복성(LRS)을 사용하여 Blob 컨테이너를 프로비저닝합니다.  NetApp Backup and Recovery 활성화한 후 데이터가 서로 다른 영역 간에 복제되도록 하려면 이 설정을 영역 중복성(ZRS)으로 변경할 수 있습니다.  Microsoft 지침을 참조하세요.<block ref="c549763665cfbb93dbccfdbf667aa0f2" category="inline-link-rx"></block> .</block>
   <block id="5befa7486c8d00eaafce2041341f9c2e" category="list-text">다른 Azure 구독에서 백업을 만드는 데 필요한 설정</block>
@@ -1583,7 +1579,6 @@
   <block id="88a7904e700f31e4cf7bb57f46eb7a09" category="list-text">백업을 시작하려면 다음을 계속하세요.<block ref="cf0309d29ec4628c69a24a15a021ad35" category="inline-xref-macro-rx"></block> .</block>
   <block id="b96778e4cd2c48436423057f2b9568a3" category="paragraph">백업을 위한 Azure 대상이 *시스템* 페이지에 시스템으로 존재하는 경우 ONTAP 클러스터를 Azure Blob 개체 스토리지로 끌어다 놓을 수 있습니다.</block>
   <block id="a2b724613c39ef29deebeb977e432480" category="list-text">백업 및 복구 막대에서 *볼륨*을 선택합니다.  볼륨 탭에서 *작업*을 선택하세요.<block ref="29668165f4efcae1e525eece87489e44" category="inline-image-macro-rx" type="image"></block> 아이콘을 클릭하고 단일 볼륨(이미 복제나 개체 스토리지 백업이 활성화되지 않은 볼륨)에 대해 *백업 활성화*를 선택합니다.</block>
-  <block id="c3694a048dbc829bb10fdffdf4d06cfe" category="list-text">첫 번째 볼륨을 선택한 후에는 모든 FlexVol 볼륨을 선택할 수 있습니다.  (FlexGroup 볼륨은 한 번에 하나씩만 선택할 수 있습니다.)  기존의 모든 FlexVol 볼륨을 백업하려면 먼저 볼륨 하나를 선택한 다음 제목 행의 상자를 선택합니다.</block>
   <block id="421239975ac0190f099c7d9e7999845f" category="list-text">로컬 스냅샷, 복제 및 개체 스토리지 백업 등 백업 옵션 중 하나 또는 전부를 원하는지 여부</block>
   <block id="c261701c0a638fff16b256b7172f9ad8" category="list-text">*로컬 스냅샷*: 기존 스냅샷 정책을 선택하거나 새로 만듭니다.</block>
   <block id="b18210e92f4a87b1f7c6722188562864" category="admonition">복제를 활성화하기 전에 사용자 지정 정책을 생성하려면 다음을 참조하세요.<block ref="d9904d3bd7927987056edc09c02007e9" category="inline-link-macro-rx"></block> .</block>
@@ -1904,7 +1899,6 @@
   <block id="7da78d28f4669d299817775a1035d272" category="list-text"><block ref="7da78d28f4669d299817775a1035d272" category="inline-link-rx"></block></block>
   <block id="96fe77e6e2cd8589ca112918c9a04ec6" category="section-title">콘솔 에이전트를 위한 네트워킹 준비</block>
   <block id="8544a73c8f1ed9d1174487e7b7fa086b" category="paragraph">콘솔 에이전트에 필요한 네트워크 연결이 있는지 확인하세요.</block>
-  <block id="15427d0a2840aa09c27fa15b5a2886f3" category="list-text">NetApp Backup and Recovery 와 Blob 개체 스토리지에 대한 포트 443을 통한 HTTPS 연결<block ref="a7858263bce6ec9551f5c1d76a8113be" category="inline-link-rx"></block> )</block>
   <block id="c8a6f5b35623034a3b81bd2fc65c5050" category="inline-link">Azure의 콘솔 에이전트에 대한 규칙</block>
   <block id="ea98085d9c8873d99f99f5a8a1ed80cc" category="list-text">Azure 및 Azure Government 배포에는 추가 인바운드 보안 그룹 규칙이 필요합니다. 보다<block ref="f5e2689734fd64ad5e48acbcc4fcc6c5" category="inline-link-rx"></block> 자세한 내용은.</block>
   <block id="8240150c9129fb5bbd345db1d278bce1" category="list-text">Azure 저장소에 대한 VNet 개인 엔드포인트를 활성화합니다.  ONTAP 클러스터에서 VNet으로 ExpressRoute 또는 VPN 연결이 있고 콘솔 에이전트와 Blob 스토리지 간 통신을 가상 사설망(*비공개* 연결)에 유지하려는 경우 이 작업이 필요합니다.</block>
@@ -1915,8 +1909,6 @@
   <block id="99502accd75b1c001f0d4173b25e6554" category="inline-link">Azure Marketplace에서 제공하는 NetApp Console</block>
   <block id="38b11d9697757c33227037f48357f555" category="list-text">NetApp Backup and Recovery BYOL 라이선스의 경우, 라이선스 기간과 용량 동안 서비스를 사용할 수 있도록 하는 NetApp 의 일련 번호가 필요합니다. <block ref="706a4c6b2a498be3949e082e6d4f63b6" category="inline-link-macro-rx"></block>.</block>
   <block id="39476a4d8825e098719d72ca18619ed8" category="list-text">백업이 저장될 개체 스토리지 공간에 대한 Azure 구독이 필요합니다.</block>
-  <block id="a2dc9a4fb704e8ca875a1a77d909ba7d" category="paragraph">Azure Government 지역을 포함한 모든 지역의 온-프레미스 시스템에서 Azure Blob으로 백업을 만들 수 있습니다.  서비스를 설정할 때 백업을 저장할 지역을 지정합니다.</block>
-  <block id="e205929749fe8da699042c6ba176c09f" category="list-text">ONTAP 클러스터는 백업 및 복원 작업을 위해 클러스터 간 LIF에서 Azure Blob 저장소로 포트 443을 통해 HTTPS 연결을 시작합니다.</block>
   <block id="92cc6f012ccda72f0aac6364e38469e9" category="paragraph">ONTAP 객체 스토리지에서 데이터를 읽고 씁니다. 객체 스토리지는 결코 시작되지 않고, 단지 응답만 합니다.</block>
   <block id="e683c8d17cee340e56653758650f3736" category="list-text">ONTAP 콘솔 에이전트에서 클러스터 관리 LIF로의 인바운드 연결이 필요합니다.  콘솔 에이전트는 Azure VNet에 상주할 수 있습니다.</block>
   <block id="b04d41e3b51c1f118a8384301436e19a" category="list-text">백업하려는 볼륨을 호스팅하는 각 ONTAP 노드에는 클러스터 간 LIF가 필요합니다.  LIF는 ONTAP 개체 스토리지에 연결하는 데 사용해야 하는 _IPspace_와 연결되어야 합니다.<block ref="0edb32ced43734581c082142ee8a87a9" category="inline-link-rx"></block> .</block>
@@ -2465,7 +2457,6 @@
   <block id="d1e78885195470cf33cb8f9291c0bba6" category="list-text">AWS의 경우 30일 보존 기간을 사용하여 버킷에서 개체 잠금을 활성화해야 합니다.</block>
   <block id="bc8f2392396da79157f4c431c6896bbc" category="list-text">Azure의 경우 버전 수준 불변성 지원이 포함된 저장소 클래스를 만들어야 합니다.</block>
   <block id="80ce2cedb0425adf0c19e467f3b5d08f" category="section-title">어떤 콘솔 에이전트 배포 모드를 사용하고 있습니까?</block>
-  <block id="c2bb04382ff014dac3da6a200f29a092" category="paragraph">NetApp Console 비즈니스 및 보안 요구 사항을 충족하는 방식으로 콘솔을 사용할 수 있도록 다양한 배포 모드를 제공합니다.  _표준 모드_는 콘솔 SaaS 계층을 활용하여 모든 기능을 제공하는 반면, _제한 모드_와 _개인 모드_는 연결 제한이 있는 조직에서 사용할 수 있습니다.</block>
   <block id="87fc1df694d240556b315b5a66ddab48" category="inline-link">NetApp Console 배포 모드에 대해 자세히 알아보세요</block>
   <block id="cb4eb4bfd5e8b0d2810ce42aa2349cb8" category="paragraph"><block ref="a9f1702e0ab2d23396c3d8966ac018c9" category="inline-link-rx"></block>.</block>
   <block id="b41bae1862cc28338655904ad32e407e" category="section-title">인터넷 연결이 완벽하게 가능한 사이트 지원</block>
@@ -2562,7 +2553,6 @@
   <block id="9336df9a96bed9adb0f67170b2dad2b3" category="inline-image-macro">찾아보기 및 복원을 사용하여 볼륨 복원 작업을 수행하는 흐름을 보여주는 다이어그램입니다.</block>
   <block id="38aad7ac8bd6898064d142472e3e7624" category="paragraph"><block ref="7d27a3070fb1dce60f7cb72cb7d60b55" category="inline-image-macro-rx" type="image"></block></block>
   <block id="00e49e17372cc54391186a012dcec566" category="list-text">_찾아보기 및 복원_ 섹션에서 *볼륨 복원*을 선택합니다.</block>
-  <block id="7eccde2a14cd84f78dde1af09cf04af9" category="list-text">_소스 선택_ 페이지에서 복원하려는 볼륨의 백업 파일로 이동합니다.  복원하려는 날짜/시간 스탬프가 있는 *시스템*, *볼륨*, *백업* 파일을 선택합니다.</block>
   <block id="ec4f513ca338429ab9e381b2d0283d04" category="list-text">_대상 선택_ 페이지에서 볼륨을 복원할 *시스템*을 선택합니다.</block>
   <block id="4f77ec7cb4d938e815d515d86daf431e" category="list-text">개체 스토리지에서 백업 파일을 복원할 때 온프레미스 ONTAP 시스템을 선택하고 개체 스토리지에 대한 클러스터 연결을 아직 구성하지 않은 경우 추가 정보를 입력하라는 메시지가 표시됩니다.</block>
   <block id="51610f62d18ca7d65b1b6ede56b0ec28" category="list-text">Azure Blob에서 복원할 때 대상 볼륨이 상주할 ONTAP 클러스터의 IP 공간을 선택하고, 개체 스토리지에 액세스할 Azure 구독을 선택하고, 선택적으로 VNet 및 서브넷을 선택하여 안전한 데이터 전송을 위한 개인 엔드포인트를 선택합니다.</block>
@@ -2592,8 +2582,6 @@
   <block id="7f3b049ad5900157b661c3f11e45c18c" category="section-title">폴더 및 파일 복원</block>
   <block id="a6d15ed479d88aab273727debe09b199" category="paragraph">ONTAP 볼륨 백업에서 볼륨으로 폴더나 파일을 복원하려면 다음 단계를 따르세요.  폴더나 파일을 복원하는 데 사용할 볼륨의 이름과 백업 파일의 날짜를 알아야 합니다.  이 기능은 라이브 브라우징을 사용하여 각 백업 파일 내의 디렉토리와 파일 목록을 볼 수 있습니다.</block>
   <block id="a19213459f6819b386fb315d0d0a38f3" category="list-text">_찾아보기 및 복원_ 섹션에서 *파일 또는 폴더 복원*을 선택합니다.</block>
-  <block id="8dae1c1faacbe2a68a103e4d19abbda1" category="list-text">_소스 선택_ 페이지에서 복원하려는 폴더나 파일이 포함된 볼륨의 백업 파일로 이동합니다.  파일을 복원할 날짜/시간 스탬프가 있는 *시스템*, *볼륨*, *백업*을 선택합니다.</block>
-  <block id="a4d28c95dc9a398dc52d0e10b7e6526a" category="list-text">*다음*을 선택하면 볼륨 백업의 폴더와 파일 목록이 표시됩니다.</block>
   <block id="cbb08f72335795850ccfc691c171d12b" category="paragraph">보관 저장소 계층에 있는 백업 파일에서 폴더나 파일을 복원하는 경우 복원 우선순위를 선택할 수 있습니다.</block>
   <block id="85a7bc53afc77150588eb7e96fff336f" category="paragraph"><block ref="ee2d4c64a4d42f71a3357c6cd2b7b94b" category="inline-link-macro-rx"></block>. <block ref="bf09a0f29ffa1dc0ee63da51e58f16ef" category="inline-link-macro-rx"></block>. <block ref="9220ac6939e2eccbf843225c6d0eb5f6" category="inline-link-macro-rx"></block>. Google 보관함 저장 계층의 백업 파일은 거의 즉시 복원되며 복원 우선 순위가 필요하지 않습니다.</block>
   <block id="fa7edcf4876f70f9cdbd4ded39683873" category="list-text">_항목 선택_ 페이지에서 복원하려는 폴더나 파일을 선택하고 *계속*을 선택합니다.  해당 항목을 찾는 데 도움이 되는 내용:</block>
@@ -4608,7 +4596,6 @@
   <block id="d3a956cbe0bf78268d257899952f08c7" category="list-text">*Organization admin* 및 *Backup and Recovery super admin*: 이러한 역할을 가진 사용자는 조직 전체의 모든 리소스를 볼 수 있으며, Backup and Recovery 워크로드를 검색하고 프로젝트(예: US East 또는 US West)에 할당할 수 있습니다.</block>
   <block id="57b7754010d1d0d98e95e4196832fff4" category="list-text">*폴더 또는 프로젝트 관리자* 및 *Backup and Recovery 슈퍼 관리자*: 이러한 역할을 가진 사용자는 할당된 폴더 또는 프로젝트의 리소스만 볼 수 있지만, Backup and Recovery 워크로드를 검색하고 해당 프로젝트에 할당할 수 있습니다.</block>
   <block id="3b4277556de7d3613194280e020b6065" category="paragraph">조직 관리자, 폴더 관리자 또는 프로젝트 관리자는 워크로드가 포함된 프로젝트에 NetApp Console 사용자를 추가합니다. 사용자의 액세스 요구 사항에 따라 조직 뷰어 역할과 Backup and Recovery 역할을 할당합니다. 적절한 Backup and Recovery 역할을 가진 사용자는 이러한 프로젝트의 새 워크로드에 자동으로 액세스할 수 있습니다.</block>
-  <block id="88fc0613362536e4ff2a625c2d60a42f" category="paragraph">NetApp Backup and Recovery for ONTAP 볼륨을 사용하기 전에 다음 제한 사항을 검토하십시오.</block>
   <block id="d04c100aa8e9be0aa91497c899b0ae70" category="list-text">FlexGroup 볼륨은 한 번에 하나씩만 복제 대상으로 선택할 수 있습니다. 각 FlexGroup 볼륨에 대해 백업을 별도로 활성화해야 합니다.</block>
   <block id="0a1be80c0c91abdd10a795c65987cc4c" category="paragraph">FlexVol 볼륨에는 이러한 제한이 없습니다. 시스템의 모든 FlexVol 볼륨을 선택하고 동일한 백업 정책을 할당할 수 있습니다.</block>
   <block id="8e46cbca822594e1ba592a2db6c34e21" category="list-text">SnapMirror 레이블<block ref="b17c9a947d4e38d7975718380fab6b7a" prefix=" " category="inline-code"></block> 및<block ref="02d69a40f5f4cdc817176fabd085b511" prefix=" " category="inline-code"></block>과(와) 관련된 관계는 클라우드에 백업되지 않습니다.</block>
@@ -5301,7 +5288,6 @@
   <block id="d4c627b86ea7fcc97aab9ca0d343fcbe" category="inline-link">ONTAP CLI를 사용하여 스냅샷 정책 생성</block>
   <block id="4171790834a17f92e35176a29fd09458" category="paragraph"><block ref="244560fcf5d380e290ecd4b178a412c9" category="inline-link-rx"></block> <block ref="d8ea6acc45a89d2ab361031769419dd5" category="inline-link-rx"></block> <block ref="6a671fae687ae09ed6ec2eb759a70329" category="inline-link-rx"></block> <block ref="76f9b86225921137bc166f71caebf3f1" category="inline-link-rx"></block> <block ref="ab2445e139747cf732d46d877cc62a64" category="inline-link-rx"></block> <block ref="9c225a8772c7b3c40b62701739b123cf" category="inline-link-rx"></block></block>
   <block id="32fe9a563ca84556ad18ae2933089bed" category="admonition">이 설정은 오브젝트 스토리지 백업에만 사용할 수 있습니다. 이러한 설정은 스냅샷 또는 복제 설정에는 영향을 미치지 않습니다.</block>
-  <block id="3853002b75aefc21d388f510cae8f516" category="paragraph">*위치* 열에는 백업 파일(스냅샷)이 *로컬*(소스 시스템의 스냅샷), *보조*(보조 ONTAP 시스템의 복제된 볼륨) 또는 *오브젝트 스토리지*(오브젝트 스토리지의 백업 파일)인지 여부가 표시됩니다. 복원할 파일을 선택하십시오.</block>
   <block id="bf550c792f32f60cca4d833c734e3139" category="paragraph">PDB 또는 테이블스페이스를 특정 시점이나 SCN으로 복원하는 경우:</block>
   <block id="6d26fc4748876aad896b3483365ea28f" category="list-text"><block ref="d77f3c9db249e472a92ac4b41ecc4805" prefix="" category="inline-code"></block>은(는) 특정 시점 복구를 위해 선택할 수 없습니다.</block>
   <block id="bba24b3818e297fabc67f6f7560b0988" category="list-text">제어 파일 복원은 PDB 또는 PDB 테이블스페이스의 특정 시점 복구와 함께 사용할 수 없습니다.</block>
@@ -5586,7 +5572,6 @@
   <block id="a48a0937fc12df9714feb4f90708686d" category="cell">9.17.1 이상</block>
   <block id="33bb0fb1eb1d7544e65ed467aa0cf274" category="cell">9.19.1 이상</block>
   <block id="9ca7107af6688cc44a1bcc2ce2046b03" category="cell"><block ref="85f823e464828e8803d4ef0669c47bde" prefix="" category="inline-code"></block></block>
-  <block id="abe72bc586e5883f1af04cf80727dc68" category="list-text">최소 ONTAP 9.8이며, ONTAP 9.8P13 이상 버전을 권장합니다. Azure 오브젝트 스토리지에 Microsoft Entra ID 인증을 사용하는 경우 ONTAP 9.16.1 이상 버전이 필요합니다.</block>
   <block id="0c4cf99159d4cd1b532e2ab5e24174cb" category="section-title">Azure 오브젝트 저장소에서 Microsoft Entra ID 인증을 사용하기 위한 요구 사항</block>
   <block id="42920e377000a5bd5c1d6ca781abb0d8" category="paragraph">Azure 인증에 스토리지 계정 액세스 키를 사용하지 않으려는 경우, Azure 오브젝트 스토리지 버킷을 생성하거나 기존 Azure 버킷 구성을 편집할 때 Azure 오브젝트 스토리지에 대한 Microsoft Entra ID 인증을 활성화할 수 있습니다. 이 옵션은 ONTAP 9.16.1 이상 버전이 실행되는 Azure 시스템의 Cloud Volumes ONTAP에서 지원됩니다.</block>
   <block id="19491804ac62048a8e851071df62ae81" category="admonition">동일한 Cloud Volumes ONTAP 시스템 내에서 서로 다른 오브젝트 저장소 구성에 대해 서로 다른 인증 방법을 사용할 수 있지만, 오브젝트 저장소 구성을 Microsoft Entra ID를 사용하도록 변경한 후에는 스토리지 계정 키를 사용하는 방식으로 되돌릴 수 없습니다.</block>
@@ -5890,7 +5875,6 @@
   <block id="4673e46faba78d14200a232a440349f4" category="cell">Google Cloud NetApp Volumes Flex (Oracle Database 및 VMware 워크로드에만 해당)</block>
   <block id="13b13feeb79c410e7ea4bc459d2d8402" category="cell">Google Cloud NetApp Volumes Flex</block>
   <block id="3569ba028d06272de9c6ad7b95cc26a3" category="cell">Amazon FSx for NetApp ONTAP (Microsoft SQL Server, Oracle Database 및 VMware 워크로드만 해당)</block>
-  <block id="5ac62c42b8923cbbcf88a944aa9e62b6" category="cell">Amazon S3 (Cloud Volumes ONTAP에서만)</block>
   <block id="4aae266054b7913b4a49b5bba6b2cb50" category="paragraph">2차 시스템(복제된 볼륨) 또는 오브젝트 스토리지(백업 파일)에 있는 백업 파일, 가상 머신, 데이터베이스 또는 Kubernetes 리소스의 데이터를 다음 시스템으로 복원할 수 있습니다. 스냅샷은 소스 시스템에 상주하며 동일한 시스템으로만 복원할 수 있습니다.</block>
   <block id="9765ad2ecfd61a46ff868e7596bf496d" category="cell">백업 위치(오브젝트 저장소)</block>
   <block id="989d412f8649103b82711fd2a6496fb7" category="cell">오브젝트 스토리지(백업)에서 복원할 때의 대상 시스템</block>
@@ -6208,7 +6192,6 @@
   <block id="2ba14c31a5cd1dcfcf78ba9dd0b173ea" category="list-text">활성화 마법사에서 기본 Amazon S3 암호화 키 대신 데이터 암호화를 위한 자체 고객 관리 키를 선택할 수 있습니다. 이 경우 고객 관리 키를 이미 설정해 두어야 합니다.<block ref="bfab1fe336406f519c233add80b595e0" category="inline-link-rx"></block>.</block>
   <block id="1a573cf6c5b90e5234648544f637c007" category="paragraph">Cloud Volumes ONTAP과 NetApp Backup and Recovery를 묶어서 사용할 수 있는 연간 계약의 경우, Cloud Volumes ONTAP 시스템을 생성할 때 연간 계약을 설정해야 합니다. 이 옵션으로는 온프레미스 데이터를 백업할 수 없습니다.</block>
   <block id="6ac43c9fe45432435d11754f7b1babda" category="summary">NetApp Backup and Recovery를 사용하여 Cloud Volumes ONTAP 볼륨을 Azure Blob 스토리지에 백업하고, 요구 사항을 확인하고, 서비스를 활성화하고, 볼륨에 대한 백업을 활성화합니다.</block>
-  <block id="0a8461b58da7ccc36b3bc75d5030787c" category="doc">NetApp Backup and Recovery를 사용하여 Cloud Volumes ONTAP을 Azure Blob Storage에 백업</block>
   <block id="0adefc171c98e2ac46b7ef622d5fb68c" category="paragraph">Azure Blob Storage에 볼륨 백업을 시작하기 전에 지원되는 구성인지 확인하십시오.</block>
   <block id="fd6f6cfbcc0f027a5ca4938551521483" category="paragraph">이 이미지는 각 구성 요소와 구성 요소 간에 준비해야 할 연결 부분을 보여줍니다.</block>
   <block id="e4f2cf3e78109b76607eefab66233fee" category="paragraph">활성화 마법사에서 기본 Microsoft 관리 암호화 키 대신 고객 관리 키를 사용하여 데이터를 암호화할 수 있습니다. 이 경우 Azure 구독, 키 자격 증명 모음 이름 및 키가 필요합니다.<block ref="50f2f49feb0afd07f1969b5faf2ca775" category="inline-link-rx"></block>.</block>
@@ -6241,7 +6224,6 @@
   <block id="aed6081e6b39b0f616e97e05abde6070" category="list-text">이미 콘솔 에이전트가 있는 경우 계속 진행하십시오. *다음*을 선택하십시오.</block>
   <block id="875377740ffdb9fd65883d8f5f95f8a2" category="paragraph">선택 사항을 검토하고 필요한 경우 조정하십시오.</block>
   <block id="401c59f52c47c3c4b984bfc788839dfe" category="summary">NetApp Backup and Recovery를 사용하여 환경을 준비하고 온프레미스 ONTAP 볼륨의 백업을 Azure Blob Storage로 활성화하십시오.</block>
-  <block id="d72ef1702405f2f64b59cc8391f6dc18" category="doc">NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 데이터를 Azure Blob Storage에 백업</block>
   <block id="b1f63824a1523dc4f50c45ba64cbf3bc" category="paragraph">NetApp Backup and Recovery에서 온프레미스 ONTAP 시스템의 볼륨 데이터를 2차 스토리지 시스템과 Azure Blob Storage에 백업할 수 있습니다. 환경을 준비한 다음 백업을 활성화하여 볼륨을 보호하십시오.</block>
   <block id="ba6e8196539afe3c8d483bc06ae08171" category="list-text">NetApp Backup and Recovery Search &amp; Restore가 제대로 작동하려면 콘솔 에이전트와 Azure Synapse SQL 서비스 간의 통신을 위해 포트 1433이 열려 있어야 합니다.</block>
   <block id="a43704ace6b36177b1a3b4122d1f532f" category="paragraph">NetApp Backup and Recovery는 권한 모델로 _Azure 액세스 정책_을 지원합니다. _Azure 역할 기반 액세스 제어_(Azure RBAC) 권한 모델은 현재 지원되지 않습니다.</block>
@@ -6380,4 +6362,46 @@
   <block id="6520af307bf6809e056c119993409d88" category="paragraph">*예시*: 오전 1시부터 5시간 간격으로 반복되는 SnapCenter 시간별 정책을 사용하는 경우, NetApp Backup and Recovery(마이그레이션 후)는 일정을 매일 오전 1시, 오전 6시, 오전 11시, 오후 4시, 오후 9시로 설정합니다. 일부 시간대는 건너뛰게 됩니다. 오후 9시 이후에는 다음 스냅샷이 오전 2시에 생성되어야 5시간 간격이 반복되지만, 실제로는 항상 오전 1시에 생성됩니다.</block>
   <block id="b3fc5c8e269244553faa46f55c0d5afd" category="summary">배포 유형에 맞는 Docker 또는 Podman 명령을 사용하여 콘솔 에이전트 호스트에서 NetApp Backup and Recovery를 다시 시작하십시오.</block>
   <block id="a1d1c459bfe9fc7ab52f461d8eb57876" category="summary">각 사용자가 액세스할 수 있는 NetApp Backup and Recovery 기능 및 작업을 제어하는 IAM 역할을 찾으십시오.</block>
+  <block id="fe137bb7e7054941bc9c91c50085f74f" category="list-text">*디스크 간 백업 아키텍처를 사용한 Amazon FSx for NetApp ONTAP 지원*: 이제 동일한 AWS 리전 또는 다른 AWS 리전에서 Amazon FSx for NetApp ONTAP을 기본 스토리지로, 다른 FSx for NetApp ONTAP 파일 시스템을 2차 스토리지로 사용하는 디스크 간 백업 아키텍처를 활용하여 Kubernetes 보호 정책을 생성할 수 있습니다. 또한 Cloud Volumes ONTAP을 기본 스토리지로, FSx for NetApp ONTAP을 2차 스토리지로 사용할 수도 있습니다.</block>
+  <block id="f0fe6c245af38530401dcf0ad8dfed35" category="list-text">*qtree 복원 문제 수정*: 이전에는 ontap-nas-economy 볼륨 복원 시 qtree 디렉터리의 소유자 및 권한이 잘못 복원되는 문제가 있었습니다. 이번 릴리스에서 이 문제가 해결되었습니다.</block>
+  <block id="28a7fe5c0d3dddc8f87571ff9c276c1d" category="paragraph">Kubernetes 보호 정책 생성에 대한 자세한 내용은 다음을 참조하십시오<block ref="bfe6c4e3e3b18b6562d50ee9cf2c4f82" category="inline-link-rx"></block>.</block>
+  <block id="04df59aebaa27ff65cee06cd27064bff" category="list-text">*복원 인터페이스 개선*: ONTAP 볼륨용 복원 마법사의 레이아웃이 새롭게 바뀌고 탐색 기능이 향상되었습니다:</block>
+  <block id="335272593837dc282e2df95a4a0177c6" category="list-text">*향상된 선택 테이블*: 선택 테이블에 한 번에 더 많은 행과 열이 표시됩니다. 복원 화면은 간격과 이동 경로 표시를 개선하여 워크플로우에서 현재 위치를 확인할 수 있습니다.</block>
+  <block id="f0e5c0e1059e3a13f23bf2b09cc506f2" category="list-text">*단계별 탐색*: *다음* 및 *계속* 버튼 기능이 개선되어 실수로 다음 주요 단계로 건너뛰는 것을 방지합니다. *이전* 버튼을 누르면 마지막으로 완료한 화면으로 돌아가며 이전 선택 사항이 유지되므로 단계를 다시 시작할 필요가 없습니다.</block>
+  <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*소스 볼륨 선택 시 더 자세한 정보 표시*: 이제 볼륨 목록에 볼륨 유형, 볼륨 스타일, SnapLock 유형, 기존 보호 및 보호 상태가 표시됩니다. 기존 보호 열이 더 넓어져 모든 보호 표시기(스냅샷, 복제 및 백업)를 확인할 수 있습니다.</block>
+  <block id="da6b444d508815a1ee28ad87ca1663f9" category="list-text">*Azure 중국 리전에 호스팅된 볼륨 보호 지원*: 이제 ONTAP 볼륨을 Azure 중국(21Vianet)의 Azure Blob 스토리지에 백업할 수 있습니다. 이 지원은 Cloud Volumes ONTAP과 온프레미스 ONTAP 시스템 모두에 적용됩니다. 상용 Azure 및 Azure 정부 리전은 변경되지 않았습니다.</block>
+  <block id="14416421c32790bf85fab615846254ca" category="paragraph">ONTAP 볼륨용 NetApp Backup and Recovery를 사용하기 전에 백업, 복제 및 복원 작업에 영향을 미치는 알려진 제한 사항을 검토하십시오.</block>
+  <block id="fdaca2afe78b2cea2e2f9c64c7edcb19" category="list-text">NetApp Backup and Recovery는 콘솔 에이전트가 Azure 중국 지역에 배포된 경우에만 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템을 Microsoft Azure 중국(21Vianet) 지역의 Azure Blob 스토리지에 백업할 수 있습니다. 상용 Azure 지역, Azure Government 또는 온프레미스에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. 또한 콘솔 에이전트는 제한된 모드가 아닌 표준 모드로 실행되어야 합니다.</block>
+  <block id="e88a36fd67132b05254981c68926aab6" category="list-text">볼륨 A에서 볼륨 B로, 그리고 볼륨 B에서 볼륨 C로 복제가 이루어지는 캐스케이드 구성은 지원되지 않습니다. 볼륨 A에서 볼륨 B로의 복제는 지원됩니다.</block>
+  <block id="c861d15f37332a4a81b2f76e51b35a84" category="list-text">데이터를 백업할 때 NetApp Backup and Recovery는 NetApp 볼륨 암호화(NVE)를 유지하지 않습니다. NVE 볼륨의 암호화된 데이터는 대상으로 전송되는 동안 복호화되며 암호화는 유지되지 않습니다.</block>
+  <block id="72bdf8f4dafb7832ebc8e2b3d79633e4" category="list-text">Amazon FSx for NetApp ONTAP (Kubernetes 워크로드 전용)</block>
+  <block id="f1fe406d251959b551346911bb9e70eb" category="cell">Amazon FSx for NetApp ONTAP (Microsoft SQL Server, Oracle Database, VMware 및 Kubernetes 워크로드만 해당)</block>
+  <block id="186470bf0d26e8e5ab1ee24f2acbb926" category="list-text">동일하거나 다른 AWS 리전에 있는 Amazon FSx for NetApp ONTAP (Kubernetes 워크로드만 해당)</block>
+  <block id="02b36d5d2867083e930cd24a7ec2004f" category="cell">Amazon S3 (Cloud Volumes ONTAP에서만 사용 가능하며 Kubernetes 워크로드에서는 사용할 수 없습니다)</block>
+  <block id="227450ed1235c305581924d014ebf3e3" category="list-text">*디스크 대 디스크*: 기본 스토리지(디스크)에서 2차 스토리지(디스크)로. ONTAP 대 ONTAP 데이터 보호 전략은 두 ONTAP 시스템 간에 데이터를 복제하여 고가용성과 재해 복구를 보장합니다. 이는 일반적으로 동기 및 비동기 복제를 모두 지원하는 SnapMirror를 사용하여 구현됩니다. 이 방법은 강력한 데이터 보호를 위해 여러 위치에서 데이터를 최신 상태로 유지하고 사용할 수 있게 해줍니다. Amazon FSx for NetApp ONTAP의 경우, 동일한 AWS 리전 또는 다른 AWS 리전에서 FSx for NetApp ONTAP 파일 시스템을 기본 스토리지로 사용하고 다른 FSx for NetApp ONTAP 파일 시스템을 2차 스토리지로 사용하여 이 옵션을 사용할 수 있습니다. 또한 Cloud Volumes ONTAP을 기본 스토리지로 사용하고 FSx for NetApp ONTAP을 2차 스토리지로 사용할 수도 있습니다.</block>
+  <block id="48d0ab545e0e4640a771800e57203914" category="list-text">Amazon FSx for NetApp ONTAP은 디스크 간 백업 아키텍처를 사용하는 기본 또는 2차 스토리지로 지원됩니다. Kubernetes 클러스터는 AWS에서 실행되는 자체 관리형 클러스터여야 합니다.</block>
+  <block id="2093b28ab56b30de9a797c9c2153efc2" category="doc">NetApp Backup and Recovery를 사용하여 Cloud Volumes ONTAP을 Azure Blob에 백업</block>
+  <block id="988ec48b0201495ae885d2069c5c039e" category="list-text">최소 ONTAP 9.8이며, ONTAP 9.8P13 이상 버전을 권장합니다. Azure 오브젝트 스토리지에 Microsoft Entra ID 인증을 사용하는 경우 ONTAP 9.16.1 이상 버전이 필요합니다.</block>
+  <block id="24d0c1000735c07c100643dfd2c657a5" category="list-text">NetApp Backup and Recovery는 모든 Azure 상용 지역 및 Azure 정부 지역에서 지원됩니다.</block>
+  <block id="4b7f7241adc0866f93f6b5c5efe51116" category="paragraph">NetApp Backup and Recovery는 콘솔 에이전트가 Azure 중국 지역(중국 동부, 중국 동부 2, 중국 동부 3, 중국 북부, 중국 북부 2 또는 중국 북부 3)에 배포된 경우 Azure 중국(21Vianet) 지역에서도 지원됩니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 관리, 로그인 및 Blob 스토리지 엔드포인트를 자동으로 사용합니다. 다른 Azure 클라우드에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. Azure 중국의 콘솔 에이전트 요구 사항에 대한 자세한 내용은 <block ref="9fa9ecad0fff4855b8674bbd19f98b10" category="inline-xref-macro-rx"></block>를 참조하십시오.</block>
+  <block id="f0d95de32c66af67d2001f5de2d918ea" category="paragraph">Azure China에 백업하려면 표준 모드로 Azure China 지역에 Console agent를 배포하십시오(제한된 모드는 지원되지 않음). Console agent에서<block ref="c47032ae4cfd6c7a16fbace8a91861b3" prefix=" " category="inline-code"></block>로의 아웃바운드 HTTPS(포트 443)를 허용하십시오. 여기에는<block ref="3bfccc2d6d33c6f24783c29a56602fbd" prefix=" " category="inline-code"></block> 및<block ref="14392ea92ffddff9801ea7a9f0f2f86f" prefix=" " category="inline-code"></block>와 Console agent에 필요한 다른 엔드포인트가 포함됩니다.</block>
+  <block id="102036d1d4f838cf832b1a662ee0517e" category="list-text">백업 및 복구 막대에서 *볼륨*을 선택합니다. 볼륨 탭에서 *작업* <block ref="29668165f4efcae1e525eece87489e44" category="inline-image-macro-rx" type="image"></block> 아이콘을 선택하고 (복제 또는 오브젝트 스토리지 백업이 이미 활성화되지 않은) 단일 볼륨에 대해 *백업 활성화*를 선택합니다.</block>
+  <block id="f9e82c6f2854f301e4c58181c4eee10b" category="list-text">첫 번째 볼륨을 선택한 후에는 모든 FlexVol 볼륨을 선택할 수 있습니다. (FlexGroup 볼륨은 한 번에 하나씩만 선택할 수 있습니다.) 기존의 모든 FlexVol 볼륨을 백업하려면 먼저 하나의 볼륨을 선택한 다음 제목 행의 확인란을 선택하십시오.</block>
+  <block id="dddd7d1da656de63ec6e7d5042bff42c" category="list-text">*로컬 스냅샷*: 오브젝트 스토리지로 복제 또는 백업을 수행하는 경우 로컬 스냅샷을 생성해야 합니다.</block>
+  <block id="f3fb5f9a87aeb5359c71827c1f2d8202" category="list-text">*암호화 키*: 새 Azure 스토리지 계정을 생성한 경우, 공급자가 제공한 암호화 키 정보를 입력하십시오. 데이터 암호화를 관리하기 위해 기본 Azure 암호화 키를 사용할지, 아니면 Azure 계정에서 고객 관리 키를 선택할지 지정하십시오.</block>
+  <block id="2a2cdc5cb95060a92466fc8878e6847d" category="list-text">선택적으로 *스냅샷 정책 레이블을 복제 및 백업 정책 레이블과 자동으로 동기화* 확인란을 선택합니다. 이렇게 하면 복제 및 백업 정책의 레이블과 일치하는 레이블이 지정된 스냅샷이 생성됩니다.</block>
+  <block id="8b741c2a741d1d766a67affa55e3ef6c" category="doc">NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 데이터를 Azure Blob에 백업합니다</block>
+  <block id="abb4cff70bb4b1b1c967ffb03681289b" category="paragraph">Azure China(21Vianet)의 Azure Blob 스토리지로 백업하려면 콘솔 에이전트를 표준 모드로 Azure China 지역에 배포해야 합니다. 온프레미스, 상용 Azure 지역 또는 Azure Government에 설치한 콘솔 에이전트는 Azure China로 백업할 수 없습니다.</block>
+  <block id="3d78cd61a91d4674e9ff79cf574244ca" category="list-text">포트 443을 통한 HTTPS 연결로 NetApp Backup and Recovery 및 Blob 오브젝트 스토리지에 연결합니다 <block ref="a7858263bce6ec9551f5c1d76a8113be" category="inline-link-rx"></block>). Azure China의 경우, Console 에이전트는 <block ref="3bfccc2d6d33c6f24783c29a56602fbd" prefix=" " category="inline-code"></block> 및 <block ref="14392ea92ffddff9801ea7a9f0f2f86f" prefix=" " category="inline-code"></block>을(를) 포함하여<block ref="c47032ae4cfd6c7a16fbace8a91861b3" prefix=" " category="inline-code"></block>에도 연결할 수 있어야 합니다.</block>
+  <block id="69ef1149b2b0a97a52355790598221e1" category="paragraph">온프레미스 시스템의 백업을 모든 Azure 상용 지역 및 Azure 정부 지역의 Azure Blob에 생성할 수 있습니다. 서비스를 설정할 때 백업이 저장될 지역을 지정합니다.</block>
+  <block id="b016245f5251d8fa6cf9fd728e2f5341" category="paragraph">콘솔 에이전트가 Azure 중국 지역에 배포된 경우, Azure 중국(21Vianet) 지역(중국 동부, 중국 동부 2, 중국 동부 3, 중국 북부, 중국 북부 2 및 중국 북부 3)의 Azure Blob에 백업을 생성할 수도 있습니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 엔드포인트를 자동으로 사용하며, 백업 스토리지 계정은 콘솔 에이전트의 지역에 생성됩니다.</block>
+  <block id="8a2074fc72f565c72e00f3f82188f6f4" category="list-text">ONTAP 클러스터는 백업 및 복원 작업을 위해 클러스터 간 LIF에서 Azure Blob storage로 포트 443을 통해 HTTPS 연결을 시작합니다. Azure China의 경우, 클러스터 간 LIF는 <block ref="098b00a80d1d110eeab1824e05fa9c62" prefix=" " category="inline-code"></block>에 대해 포트 443을 통한 아웃바운드 액세스가 필요합니다. LIF에 아웃바운드 경로가 없으면 오브젝트 스토어 확인 중에 연결 시간 초과 오류와 함께 백업이 실패합니다.</block>
+  <block id="dd2a99115a39a73e0bfc6691b1b8a202" category="paragraph">ONTAP은 오브젝트 스토리지에서 데이터를 읽고 씁니다. 오브젝트 스토리지는 연결을 시작하지 않습니다. 응답만 합니다.</block>
+  <block id="0048efd63afc8fc2c207259db9eb706e" category="paragraph">NetApp Console은 비즈니스 및 보안 요구 사항에 맞춰 Console을 사용할 수 있도록 다양한 배포 모드를 제공합니다. _표준 모드_는 Console SaaS 계층을 사용하여 모든 기능을 제공하며, _제한된 모드_와 _프라이빗 모드_는 연결에 제약이 있는 조직을 위해 제공됩니다.</block>
+  <block id="fb515af606b4ad6dec3b59a0287b4cae" category="paragraph">Azure 중국(21Vianet)의 Azure Blob 스토리지에 백업하려면 Console 에이전트를 표준 모드로 Azure 중국 지역에 배포하십시오. 자세한 내용은 위에 나열된 Azure 백업 절차를 참조하십시오.</block>
+  <block id="b97d3217cda156b35d7550657e198f11" category="list-text">_소스 선택_ 페이지에서 복원할 볼륨의 백업 파일로 이동합니다. 복원할 날짜/시간 스탬프가 있는 *시스템*, *볼륨* 및 *스냅샷*을 선택합니다. 선택하면 마법사의 다음 하위 단계로 자동으로 이동합니다.</block>
+  <block id="162b7a075ce1777720bbfe981dc2d0b4" category="paragraph">*위치* 열에는 스냅샷이 *로컬*(소스 시스템의 스냅샷), *보조*(보조 ONTAP 시스템의 복제된 볼륨) 또는 *오브젝트 스토리지*(오브젝트 스토리지의 백업 파일)인지 여부가 표시됩니다. 복원할 파일을 선택하십시오.</block>
+  <block id="99507a0ea5e9c66da18a8b9e395857a3" category="list-text">_소스 선택_ 페이지에서 복원할 폴더 또는 파일이 포함된 볼륨의 백업 파일로 이동합니다. 파일을 복원하려는 날짜/시간 스탬프가 있는 *시스템*, *볼륨* 및 *스냅샷*을 선택합니다. 선택하면 마법사의 다음 하위 단계로 자동으로 이동합니다.</block>
+  <block id="520d1813f543362134c5608776ef99ae" category="list-text">스냅샷을 선택한 후 *다음*을 선택하면 볼륨 백업의 폴더 및 파일 목록이 표시됩니다.</block>
+  <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026년 11월 23일</block>
 </blocks>
