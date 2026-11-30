@@ -36,7 +36,7 @@ image:diagram_cloud_backup_cvo_azure.png["NetApp Backup and Recovery 백업 파�
 지원되는 Azure 지역:: NetApp Backup and Recovery는 모든 Azure 상용 지역 및 Azure 정부 지역에서 지원됩니다.
 +
 --
-NetApp Backup and Recovery는 콘솔 에이전트가 Azure 중국 지역(중국 동부, 중국 동부 2, 중국 동부 3, 중국 북부, 중국 북부 2 또는 중국 북부 3)에 배포된 경우 Azure 중국(21Vianet) 지역에서도 지원됩니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 관리, 로그인 및 Blob 스토리지 엔드포인트를 자동으로 사용합니다. 다른 Azure 클라우드에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. Azure 중국의 콘솔 에이전트 요구 사항에 대한 자세한 내용은 <<콘솔 에이전트를 준비하세요>>를 참조하십시오.
+NetApp Backup and Recovery는 콘솔 에이전트가 중국 북부 3 지역에 배포된 경우 Azure 중국(21Vianet) 북부 3 지역에서도 지원됩니다. 다른 Azure 중국 지역은 지원되지 않습니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 관리, 로그인 및 Blob 스토리지 엔드포인트를 자동으로 사용합니다. 다른 Azure 클라우드에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. Azure 중국의 콘솔 에이전트 요구 사항에 대한 자세한 내용은 <<콘솔 에이전트를 준비하세요>>을(를) 참조하십시오.
 
 기본적으로 NetApp Backup and Recovery 비용 최적화를 위해 로컬 중복성(LRS)을 사용하여 Blob 컨테이너를 프로비저닝합니다.  NetApp Backup and Recovery 활성화한 후 데이터가 서로 다른 영역 간에 복제되도록 하려면 이 설정을 영역 중복성(ZRS)으로 변경할 수 있습니다.  Microsoft 지침을 참조하세요. https://learn.microsoft.com/en-us/azure/storage/common/redundancy-migration?tabs=portal["저장소 계정 복제 방식 변경"^] .
 
@@ -81,7 +81,7 @@ NOTE: 동일한 Cloud Volumes ONTAP 시스템 내에서 서로 다른 오브젝�
 
 콘솔 에이전트는 전체 또는 제한된 인터넷 액세스("표준" 또는 "제한" 모드)가 가능한 Azure 지역에 설치할 수 있습니다. https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["자세한 내용은 NetApp Console 배포 모드를 참조하세요."^] .
 
-Azure China에 백업하려면 표준 모드로 Azure China 지역에 Console agent를 배포하십시오(제한된 모드는 지원되지 않음). Console agent에서 `*.chinacloudapi.cn`로의 아웃바운드 HTTPS(포트 443)를 허용하십시오. 여기에는 `login.chinacloudapi.cn` 및 `management.chinacloudapi.cn`와 Console agent에 필요한 다른 엔드포인트가 포함됩니다.
+Azure China에 백업하려면 중국 북부 3 지역에 Console 에이전트를 표준 모드로 배포하십시오(제한된 모드는 지원되지 않음). Console 에이전트에서 `*.chinacloudapi.cn`로의 아웃바운드 HTTPS(포트 443)를 허용하십시오. 여기에는 `login.chinacloudapi.cn` 및 `management.chinacloudapi.cn`와 Console 에이전트에 필요한 기타 엔드포인트가 포함됩니다.
 
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["콘솔 에이전트에 대해 알아보세요"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Azure에서 표준 모드(전체 인터넷 액세스)로 콘솔 에이전트 배포"^]

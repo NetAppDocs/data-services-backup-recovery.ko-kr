@@ -23,7 +23,7 @@ AWS에서 콘솔 에이전트를 만드는 방법에 대한 자세한 내용은 
 +
 자세한 내용은 블로그 게시물을 참조하세요. https://community.netapp.com/t5/Tech-ONTAP-Blogs/BlueXP-Backup-and-Recovery-Feature-Blog-May-23-Updates/ba-p/444052["NetApp Backup and Recovery 기능 블로그 2023년 5월"^] .
 
-* NetApp Backup and Recovery는 콘솔 에이전트가 Azure 중국 지역에 배포된 경우에만 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템을 Microsoft Azure 중국(21Vianet) 지역의 Azure Blob 스토리지에 백업할 수 있습니다. 상용 Azure 지역, Azure Government 또는 온프레미스에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. 또한 콘솔 에이전트는 제한된 모드가 아닌 표준 모드로 실행되어야 합니다.
+* NetApp Backup and Recovery는 콘솔 에이전트가 중국 북부 3 지역에 배포된 경우에만 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템을 Microsoft Azure 중국(21Vianet) 북부 3 지역의 Azure Blob 스토리지에 백업할 수 있습니다. 다른 Azure 중국 지역은 지원되지 않습니다. 상용 Azure 지역, Azure Government 또는 온프레미스에 있는 콘솔 에이전트는 Azure 중국으로 백업할 수 없습니다. 또한 콘솔 에이전트는 제한된 모드가 아닌 표준 모드에서 실행되어야 합니다.
 +
 Azure에서 콘솔 에이전트를 만드는 방법에 대한 자세한 내용은 다음을 참조하세요. https://docs.netapp.com/us-en/console-setup-admin/task-install-connector-azure-bluexp.html["Azure에 콘솔 에이전트 설치"^] .
 

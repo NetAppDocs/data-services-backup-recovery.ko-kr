@@ -59,7 +59,7 @@ Azure VNet이나 온프레미스에 콘솔 에이전트가 이미 배포되어 �
 
 그렇지 않은 경우 해당 위치 중 하나에 콘솔 에이전트를 만들어 ONTAP 데이터를 Azure Blob 저장소에 백업해야 합니다.  다른 클라우드 공급자에 배포된 콘솔 에이전트를 사용할 수 없습니다.
 
-Azure China(21Vianet)의 Azure Blob 스토리지로 백업하려면 콘솔 에이전트를 표준 모드로 Azure China 지역에 배포해야 합니다. 온프레미스, 상용 Azure 지역 또는 Azure Government에 설치한 콘솔 에이전트는 Azure China로 백업할 수 없습니다.
+Azure China(21Vianet)의 Azure Blob Storage에 백업하려면 콘솔 에이전트를 중국 북부 3 지역에 표준 모드로 배포해야 합니다. 온프레미스, 상용 Azure 지역 또는 Azure Government에 설치한 콘솔 에이전트는 Azure China에 백업할 수 없습니다.
 
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["콘솔 에이전트에 대해 알아보세요"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Azure에 콘솔 에이전트 설치"^]
@@ -186,7 +186,7 @@ Azure와 콘솔 모두에 대한 라이선스 요구 사항을 확인해야 합�
 
 온프레미스 시스템의 백업을 모든 Azure 상용 지역 및 Azure 정부 지역의 Azure Blob에 생성할 수 있습니다. 서비스를 설정할 때 백업이 저장될 지역을 지정합니다.
 
-콘솔 에이전트가 Azure 중국 지역에 배포된 경우, Azure 중국(21Vianet) 지역(중국 동부, 중국 동부 2, 중국 동부 3, 중국 북부, 중국 북부 2 및 중국 북부 3)의 Azure Blob에 백업을 생성할 수도 있습니다. 콘솔 에이전트는 해당 지역에 따라 Azure 중국 엔드포인트를 자동으로 사용하며, 백업 스토리지 계정은 콘솔 에이전트의 지역에 생성됩니다.
+Console agent가 China North 3 지역에 배포된 경우, Azure China (21Vianet) North 3 지역의 Azure Blob에 백업을 생성할 수도 있습니다. 다른 Azure China 지역은 지원되지 않습니다. Console agent는 해당 지역에 따라 Azure China 엔드포인트를 자동으로 사용하며, 백업 스토리지 계정은 Console agent의 지역에 생성됩니다.
 
 
 
