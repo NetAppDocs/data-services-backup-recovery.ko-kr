@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: br-use-kvm-protect-overview.html 
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
-summary: NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 시스템에서 Amazon Web Services, Microsoft Azure, Google Cloud Platform 및 StorageGRID로 KVM 가상 머신을 보호하십시오. 
+summary: NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 시스템에서 클라우드 공급자로 KVM 가상 머신 및 스토리지 풀을 백업하고 복원합니다. 
 ---
 = NetApp Backup and Recovery를 사용한 KVM 보호 워크플로
 :hardbreaks:
@@ -21,7 +21,7 @@ KVM 호스트와 VM을 Apache CloudStack 등의 플랫폼에서 관리해야 Net
 NetApp Backup and Recovery를 사용하여 3-2-1 보호 전략을 구현하십시오. 이 전략에서는 원본 데이터의 복사본을 두 개의 서로 다른 스토리지 시스템에 3개 저장하고, 클라우드에도 1개를 저장합니다. 3-2-1 접근 방식의 이점은 다음과 같습니다.
 
 * 여러 개의 데이터 사본을 보관하여 내부 및 외부 사이버 보안 위협으로부터 보호합니다.
-* 다양한 미디어 유형을 사용하면 한 유형이 실패하더라도 복구할 수 있습니다.
+* 다양한 미디어 유형을 활용하면 한 유형이 실패하더라도 복구할 수 있습니다.
 * 온사이트 사본에서 빠르게 복원할 수 있으며, 온사이트 사본이 손상된 경우 오프사이트 사본을 사용할 수 있습니다.
 
 

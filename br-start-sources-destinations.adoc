@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: br-start-sources-destinations.html 
 keywords: supported systems, supported regions, backup destinations, restore destinations, backup sources, secondary system, object storage, Amazon S3, Azure Blob, Google Cloud Storage, StorageGRID, ONTAP S3, Amazon FSx for NetApp ONTAP, Google Cloud NetApp Volumes Flex 
-summary: NetApp Backup and Recovery는 다양한 소스 시스템, 2차 시스템 및 오브젝트 스토리지 대상에 걸쳐 데이터 백업 및 복원을 지원합니다. 
+summary: NetApp Backup and Recovery에서 백업 및 복원 작업을 위해 지원되는 소스 시스템, 보조 시스템, 오브젝트 스토리지 대상 및 복원 대상을 찾아보십시오. 
 ---
 = NetApp Backup and Recovery에서 지원되는 백업 및 복원 대상
 :hardbreaks:
@@ -96,6 +96,16 @@ NOTE: 현재 Wasabi는 S3 호환 객체 스토리지 제공업체 중 유일하�
 
 NOTE: "온프레미스 ONTAP 시스템"에는 FAS, AFF 및 ONTAP Select 시스템이 포함됩니다.
 
+[NOTE]
+====
+NetApp Console 로컬 배포에서 지원되는 소스, 보조 및 대상 오브젝트 스토리지에 대한 참고 사항:
+
+* NetApp Console 로컬 배포는 소스 및 보조 시스템으로 온프레미스 ONTAP 시스템만 지원합니다. Cloud Volumes ONTAP, Amazon FSx for NetApp ONTAP 및 Google Cloud NetApp Volumes 시스템은 지원되지 않습니다.
+* Google Cloud Storage는 백업 대상으로 지원되지 않습니다. Amazon S3, Azure Blob, StorageGRID, ONTAP S3 및 S3 호환 스토리지가 지원됩니다.
+* S3 호환 스토리지는 ONTAP 볼륨 및 Kubernetes 워크로드에서만 지원됩니다.
+
+
+====
 
 
 [[supported-restore-destinations]]
@@ -162,7 +172,7 @@ NOTE: 현재 Wasabi는 S3 호환 객체 스토리지 제공업체 중 유일하�
 | 온프레미스 ONTAP 시스템 
 
 
-| S3 호환 오브젝트 스토리지(ONTAP 볼륨만 해당) | 온프레미스 ONTAP 시스템 | 온프레미스 ONTAP 시스템 
+| S3 호환 오브젝트 스토리지(ONTAP 볼륨 및 Kubernetes 워크로드에만 해당) | 온프레미스 ONTAP 시스템 | 온프레미스 ONTAP 시스템 
 |===
 이러한 제한 사항은 복원에 적용됩니다:
 
@@ -174,3 +184,6 @@ NOTE: 현재 Wasabi는 S3 호환 객체 스토리지 제공업체 중 유일하�
 
 
 NOTE: "온프레미스 ONTAP 시스템"에는 FAS, AFF 및 ONTAP Select 시스템이 포함됩니다.
+
+
+NOTE: NetApp Console 로컬 배포에서는 온프레미스 ONTAP 시스템으로만 복원할 수 있습니다. Cloud Volumes ONTAP, Amazon FSx for NetApp ONTAP 및 Google Cloud NetApp Volumes 시스템은 지원되지 않으며, Google Cloud Storage에서 복원할 수 없습니다.

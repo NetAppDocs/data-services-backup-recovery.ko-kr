@@ -17,10 +17,10 @@ summary: 콘솔 에이전트, ONTAP 클러스터 및 버킷 권한 준비를 포
 NetApp Backup and Recovery를 사용하여 온프레미스 ONTAP 시스템의 볼륨 데이터를 Google Cloud Storage 및 2차 스토리지 시스템으로 백업하십시오. 환경을 준비한 다음 백업을 활성화하십시오.
 
 
+NOTE: NetApp Console 로컬 배포에서는 Google Cloud Storage를 백업 대상으로 지원하지 않습니다. 이 페이지의 단계는 NetApp Console에만 적용됩니다.
+
+
 NOTE: "온프레미스 ONTAP 시스템"에는 FAS, AFF 및 ONTAP Select 시스템이 포함됩니다.
-
-
-NOTE: NetApp Backup and Recovery 워크로드로 전환하려면 다음을 참조하세요.link:br-start-switch-ui.html["다양한 NetApp Backup and Recovery 워크로드로 전환"] .
 
 
 
@@ -88,7 +88,7 @@ Google Cloud Platform VPC에 이미 콘솔 에이전트가 배포되어 있다�
 [[verify-or-add-permissions-to-the-console-agent]]
 === 콘솔 에이전트에 대한 권한을 확인하거나 추가합니다.
 
-NetApp Backup and Recovery "검색 및 복원" 기능을 사용하려면 콘솔 에이전트 역할에 대한 특정 권한이 있어야 Google Cloud BigQuery 서비스에 액세스할 수 있습니다.  아래 권한을 검토하고, 정책을 수정해야 하는 경우 단계에 따라 진행하세요.
+NetApp Backup and Recovery의 "검색 및 복원" 기능을 사용하려면 콘솔 에이전트 역할에 Google Cloud BigQuery 서비스에 액세스할 수 있는 특정 권한이 필요합니다. 아래 권한을 검토하고 정책을 수정해야 하는 경우 다음 단계를 따르십시오.
 
 .단계
 . 에서 https://console.cloud.google.com["구글 클라우드 콘솔"^] *역할* 페이지로 이동합니다.
@@ -124,7 +124,7 @@ bigquery.tables.create
 ** NetApp Backup and Recovery BYOL 라이선스의 경우, 라이선스 기간과 용량 동안 서비스를 사용할 수 있도록 하는 NetApp 의 일련 번호가 필요합니다. link:br-start-licensing.html["BYOL 라이선스를 관리하는 방법을 알아보세요"].
 
 
-* 백업이 저장될 개체 저장 공간에 대한 Google 구독이 필요합니다.
+* 백업이 저장될 오브젝트 스토리지 공간에 대한 Google 구독이 필요합니다.
 
 
 *지원 지역*
@@ -188,7 +188,7 @@ https://docs.netapp.com/us-en/ontap/data-protection/compatible-ontap-versions-sn
 * 계단식 백업 아키텍처의 경우 _보조_ 시스템에서 다음 설정을 구성합니다.
 
 
-다음과 같은 ONTAP 클러스터 네트워킹 요구 사항이 필요합니다.
+ONTAP 클러스터는 다음 네트워킹 요구 사항을 충족해야 합니다:
 
 * ONTAP 클러스터는 백업 및 복원 작업을 위해 클러스터 간 LIF에서 포트 443을 통해 Google Cloud Storage로 HTTPS 연결을 시작합니다.
 +
@@ -197,7 +197,7 @@ ONTAP은 오브젝트 스토리지에서 데이터를 읽고 씁니다. 오브�
 * ONTAP 콘솔 에이전트에서 클러스터 관리 LIF로의 인바운드 연결이 필요합니다.  콘솔 에이전트는 Google Cloud Platform VPC에 상주할 수 있습니다.
 * 백업하려는 볼륨을 호스팅하는 각 ONTAP 노드에는 클러스터 간 LIF가 필요합니다.  LIF는 ONTAP 개체 스토리지에 연결하는 데 사용해야 하는 _IPspace_와 연결되어야 합니다. https://docs.netapp.com/us-en/ontap/networking/standard_properties_of_ipspaces.html["IPspaces에 대해 자세히 알아보세요"^] .
 +
-NetApp Backup and Recovery 설정하면 사용할 IP 공간을 입력하라는 메시지가 표시됩니다. 각 LIF가 연결된 IP 공간을 선택해야 합니다. 이는 "기본" IP 공간일 수도 있고 사용자가 만든 사용자 지정 IP 공간일 수도 있습니다.
+NetApp Backup and Recovery를 설정할 때 사용할 IPspace를 선택하라는 메시지가 표시됩니다. 각 LIF가 연결된 IPspace를 선택하십시오. "Default" IPspace이거나 사용자가 생성한 사용자 지정 IPspace일 수 있습니다.
 
 * 노드의 인터클러스터 LIF는 오브젝트 저장소에 액세스할 수 있습니다.
 * 볼륨이 위치한 스토리지 VM에 대한 DNS 서버가 구성되었습니다.  방법을 확인하세요 https://docs.netapp.com/us-en/ontap/networking/configure_dns_services_auto.html["SVM에 대한 DNS 서비스 구성"^] .

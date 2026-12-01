@@ -30,6 +30,8 @@ sidebar:
       url: "/br-limitations-kvm.html"
     - title: Oracle Database 워크로드에 대한 알려진 제한 사항
       url: "/br-limitations-oracle.html"
+    - title: Kubernetes 워크로드에 대한 알려진 제한 사항
+      url: "/br-limitations-kubernetes.html"
   - title: 시작하기
     entries:
     - title: NetApp Backup and Recovery 에 대해 알아보세요

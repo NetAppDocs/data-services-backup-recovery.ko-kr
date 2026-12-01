@@ -4,7 +4,7 @@ permalink: br-use-hyperv-protect-overview.html
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
 summary: 온프레미스 ONTAP 시스템의 Hyper-V 가상 머신을 기본 및 2차 스토리지로 백업하고 이를 복원하여 데이터를 보호하십시오. 
 ---
-= NetApp Backup and Recovery로 Hyper-V 워크로드를 보호합니다
+= NetApp Backup and Recovery의 Hyper-V 워크로드 보호에 대해 알아보십시오.
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -15,8 +15,6 @@ summary: 온프레미스 ONTAP 시스템의 Hyper-V 가상 머신을 기본 및 
 
 [role="lead"]
 NetApp Backup and Recovery를 사용하여 CIFS 공유에 호스팅된 독립 실행형 Hyper-V VM, 장애 조치 클러스터 인스턴스 및 SCVMM 프로비저닝 VM을 백업하고 복원합니다.
-
-Hyper-V 워크로드를 Amazon S3 또는 StorageGRID에 백업하고 온프레미스 Hyper-V 호스트로 복원할 수 있습니다.
 
 NetApp Backup and Recovery를 사용하여 3-2-1 보호 전략을 구현하십시오. 원본 데이터의 복사본을 서로 다른 두 개의 스토리지 시스템에 세 개, 클라우드에 한 개를 저장하는 방식입니다. 3-2-1 접근 방식의 이점은 다음과 같습니다.
 

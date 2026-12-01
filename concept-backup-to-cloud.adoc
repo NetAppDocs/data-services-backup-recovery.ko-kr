@@ -18,7 +18,7 @@ NetApp Backup and Recovery는 로컬 스냅샷, 복제 및 오브젝트 스토�
 
 워크로드는 보호, 거버넌스, 탐지 및 복구를 위해 단일 단위로 관리되는 시스템 내 리소스의 논리적 그룹입니다. Backup and Recovery에서 워크로드는 보호하는 단위입니다. 워크로드의 의미는 데이터 소스에 따라 다릅니다. Kubernetes의 경우 워크로드는 애플리케이션이고, VM 환경의 경우 가상 머신이며, 데이터베이스 환경의 경우 데이터베이스입니다.
 
-ONTAP 시스템에는 백업 및 복구 기능이 기본적으로 내장되어 있으므로 추가 하드웨어나 미디어 게이트웨이가 필요하지 않습니다. 따라서 백업 작업이 간편하고 비용 효율적입니다. NetApp Console을 사용하면 여러 리소스 관리자나 전문 인력 없이도 3-2-1 백업 변형의 전체 스펙트럼을 포함한 모든 백업 전략을 간편하게 구현할 수 있습니다.
+모든 ONTAP 시스템에는 백업 및 복구 지원 기능이 내장되어 있으므로 추가 하드웨어나 미디어 게이트웨이가 필요하지 않습니다. 내장된 지원 기능 덕분에 백업 작업을 간편하고 비용 효율적으로 수행할 수 있습니다. NetApp Console은 여러 명의 리소스 관리자나 전문 인력 없이도 3-2-1 백업 변형을 포함한 모든 백업 전략 구현을 간소화합니다.
 
 
 
@@ -49,7 +49,7 @@ NetApp Backup and Recovery 사용하면 다음 목표를 달성할 수 있습니
 ** NetApp Backup and Recovery 사용하여 VMware VM과 데이터 저장소를 보호하세요.
 ** VMware 워크로드를 지원되는 스토리지 공급자에 백업합니다.
 ** 클라우드에서 온프레미스 vCenter로 VMware 데이터를 복원합니다.
-** 백업이 수행된 정확한 위치나 대체 위치로 VM을 복원할 수 있습니다.
+** 가상 머신을 백업이 수행된 위치 또는 다른 위치로 복원합니다.
 ** SnapCenter Plug-in for VMware vSphere 없이 NetApp Backup and Recovery 사용하세요.
 ** 참조하다link:br-use-vmware-protect-overview.html["VMware 워크로드 보호"] .
 
@@ -153,9 +153,9 @@ NetApp Backup and Recovery 무료 평가판을 제공하므로 제한된 기간 
 
 세 가지 라이선스 옵션 중에서 선택할 수 있습니다.
 
-* *Bring Your Own License(BYOL)*: NetApp 에서 기간 기반(1년, 2년 또는 3년) 및 용량 기반(1TiB 단위) 라이선스를 구매합니다.  제공된 일련번호를 NetApp Console 에 입력하여 활성화하세요.  라이선스는 조직의 모든 소스 시스템을 포함합니다.  기간 또는 용량 한도에 도달하면 갱신이 필요합니다.
+* *Bring Your Own License (BYOL)*: NetApp에서 기간 기반(1년, 2년 또는 3년) 및 용량 기반(1TiB 단위) 라이선스를 구매하십시오. 제공된 일련 번호를 NetApp Console에 입력하여 활성화하십시오. 이 라이선스는 조직 내 모든 소스 시스템에 적용됩니다. 기간 또는 용량 제한에 도달하면 갱신해야 합니다.
 * *종량제(PAYGO)*: 클라우드 제공업체의 마켓플레이스를 통해 구독하고 백업된 데이터 용량(GiB)당 요금을 매월 청구받습니다. 초기 결제는 필요하지 않습니다. 처음 가입 시 30일 무료 체험을 이용할 수 있습니다. 자세한 내용은  https://docs.netapp.com/us-en/data-services-backup-recovery/br-start-licensing.html#use-a-netapp-backup-and-recovery-paygo-subscription["NetApp Backup and Recovery PAYGO 구독을 사용하세요"]을(를) 참조하십시오.
-* *기간제 계약*: AWS 및 Azure 마켓플레이스를 통해 6개월 또는 1년 단위로 이용 가능합니다. 두 가지 연간 계약이 제공됩니다:
+* *기간제 계약*: AWS 및 Azure 마켓플레이스를 통해 6개월 또는 1년 단위로 이용 가능합니다. 두 가지 연간 계약을 이용할 수 있습니다:
 +
 ** *클라우드 백업*: Cloud Volumes ONTAP 및 온프레미스 ONTAP 데이터를 백업합니다.
 ** *CVO Professional*: Cloud Volumes ONTAP 및 NetApp Backup and Recovery 가 번들로 제공되며, Cloud Volumes ONTAP 볼륨에 대한 무제한 백업이 가능합니다(백업 용량은 라이선스에 포함되지 않음).
@@ -229,7 +229,7 @@ NOTE: 보조 스토리지에서 객체 스토리지로의 변환뿐 아니라 �
 [[where-backups-reside-in-object-store-locations]]
 === 백업이 개체 저장소 위치에 있는 위치
 
-백업 복사본은 NetApp Console이 클라우드 계정에 생성하는 오브젝트 스토어에 저장됩니다. 클러스터 또는 시스템당 하나의 오브젝트 스토어가 있으며, Console은 오브젝트 스토어의 이름을 다음과 같이 지정합니다: `netapp-backup-clusteruuid`. 이 오브젝트 스토어를 삭제하지 마십시오.
+백업 복사본은 NetApp Console이 클라우드 계정에 생성하는 오브젝트 저장소에 저장됩니다. 콘솔은 오브젝트 저장소의 이름을 다음과 같이 지정합니다: `netapp-backup-clusteruuid`. 이 오브젝트 저장소를 삭제하지 마십시오.
 
 * AWS에서는 NetApp Console 사용하여 다음을 수행할 수 있습니다. https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-block-public-access.html["Amazon S3 블록 퍼블릭 액세스 기능"^] S3 버킷에.
 * Azure에서 NetApp Console은 Blob 컨테이너에 대한 스토리지 계정이 있는 새 리소스 그룹 또는 기존 리소스 그룹을 사용합니다. Console은  https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent["Blob 데이터에 대한 공개 액세스를 차단합니다."]기본적으로 이 리소스를 사용합니다.

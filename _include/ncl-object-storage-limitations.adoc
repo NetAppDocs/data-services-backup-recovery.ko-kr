@@ -1,0 +1,12 @@
+= 
+:allow-uri-read: 
+
+
+NetApp Console 로컬 배포 환경에서는 워크로드를 Amazon S3, Azure Blob Storage, StorageGRID, ONTAP S3 및 S3 호환 오브젝트 스토리지에 백업할 수 있습니다. 다음과 같은 오브젝트 스토리지 제한 사항이 적용됩니다:
+
+* Google Cloud Storage는 백업 대상으로 지원되지 않습니다.
+* S3 호환 오브젝트 스토리지는 ONTAP 볼륨 및 Kubernetes 워크로드에서만 지원됩니다.
+* S3 호환 오브젝트 스토리지에 대한 백업에서는 DataLock 및 아카이빙이 지원되지 않습니다.
+* S3 호환 오브젝트 스토리지의 경우 Backup and Recovery가 버킷을 생성합니다. 기존 버킷을 사용하거나 버킷 수준의 암호화 옵션을 설정할 수 없습니다.
+* MetroCluster 구성은 S3 호환 오브젝트 스토리지에서 지원되지 않습니다.
+

@@ -14,14 +14,29 @@ summary: SQL Server 워크로드에서 NetApp Backup and Recovery의 알려진 �
 
 
 [role="lead"]
-NetApp Backup and Recovery를 SQL Server 워크로드에 사용하기 전에 다음 제한 사항을 검토하십시오.
+데이터를 보호하기 전에 SQL Server 워크로드에 대한 NetApp Backup and Recovery의 오브젝트 스토리지, 클론 및 SnapCenter 마이그레이션 제한 사항을 검토하십시오.
 
 
 
-[[backup-and-recovery-preview-for-netapp-console-local-deployment-limitation]]
-== NetApp Console 로컬 배포용 Backup and Recovery 프리뷰 제한 사항
+[[object-storage-limitations]]
+== 오브젝트 스토리지 제한 사항
 
-NetApp Console 로컬 배포용 Backup and Recovery 미리 보기 릴리스에서는 오브젝트 스토리지로의 백업이 ONTAP S3 및 StorageGRID 대상에 대해서만 지원됩니다. 이 미리 보기 릴리스에서는 백업 아카이빙이 지원되지 않습니다.
+* SQL Server 워크로드에서는 S3 호환 오브젝트 스토리지가 지원되지 않습니다.
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== NetApp Console 로컬 배포의 오브젝트 스토리지 제한 사항
+
+NetApp Console 로컬 배포 환경에서는 워크로드를 Amazon S3, Azure Blob Storage, StorageGRID, ONTAP S3 및 S3 호환 오브젝트 스토리지에 백업할 수 있습니다. 다음과 같은 오브젝트 스토리지 제한 사항이 적용됩니다:
+
+* Google Cloud Storage는 백업 대상으로 지원되지 않습니다.
+* S3 호환 오브젝트 스토리지는 ONTAP 볼륨 및 Kubernetes 워크로드에서만 지원됩니다.
+* S3 호환 오브젝트 스토리지에 대한 백업에서는 DataLock 및 아카이빙이 지원되지 않습니다.
+* S3 호환 오브젝트 스토리지의 경우 Backup and Recovery가 버킷을 생성합니다. 기존 버킷을 사용하거나 버킷 수준의 암호화 옵션을 설정할 수 없습니다.
+* MetroCluster 구성은 S3 호환 오브젝트 스토리지에서 지원되지 않습니다.
+
 
 
 
@@ -33,13 +48,6 @@ NetApp Console 로컬 배포용 Backup and Recovery 미리 보기 릴리스에�
 * I-그룹 선택은 지원되지 않습니다.
 * QOS(최대 처리량) 옵션을 선택하는 것은 지원되지 않습니다.
 
-
-
-
-[[standard-deployment-mode-only]]
-== 표준 배포 모드만 가능
-
-이 NetApp Backup and Recovery 버전은 제한 모드나 비공개 모드가 아닌 표준 배포 모드에서만 작동합니다.
 
 
 

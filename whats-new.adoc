@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, backup, restore, NetApp Backup and Recovery, protection, sql server, workloads, volumes, snapshots' 
-summary: NetApp Backup and Recovery 의 새로운 기능을 알아보세요. 
+summary: NetApp Backup and Recovery의 새로운 기능, 개선 사항 및 수정 사항을 출시일별로 검토하십시오. 
 ---
 = NetApp Backup and Recovery 의 새로운 기능
 :hardbreaks:
@@ -15,6 +15,46 @@ summary: NetApp Backup and Recovery 의 새로운 기능을 알아보세요.
 
 [role="lead"]
 NetApp Backup and Recovery의 새로운 기능, 개선 사항 및 버그 수정 사항에 대해 알아보십시오.
+
+
+
+[[01-december-2026]]
+== 2026년 12월 1일
+
+이 NetApp Backup and Recovery 릴리스에는 다음과 같은 업데이트가 포함되어 있습니다.
+
+
+
+[[netapp-console-local-deployment-ga-release-support]]
+=== NetApp Console 로컬 배포 GA 릴리스 지원
+
+이번 릴리스에서 NetApp Backup and Recovery는 모든 워크로드에 대해 NetApp Console 로컬 배포 GA 릴리스를 지원합니다. NetApp Console 로컬 배포는 자체 인프라에 설치할 수 있는 NetApp Console의 독립 실행형 배포입니다. 이번 GA 릴리스에는 다음과 같은 새로운 기능이 포함되어 있습니다.
+
+* *백업 대상으로서의 Amazon S3*: 이제 FlexGroup 볼륨을 포함한 온프레미스 ONTAP 볼륨을 Amazon S3에 백업하고 해당 백업에서 복원할 수 있습니다. 새 버킷을 생성하거나 기존 버킷을 사용할 수 있으며, DataLock을 사용하여 백업을 삭제 및 수정으로부터 보호할 수 있습니다.
+* *Azure Blob 스토리지를 백업 대상으로 사용*: 이제 FlexGroup 볼륨을 포함한 온프레미스 ONTAP 볼륨을 Azure Blob 스토리지에 백업하고 해당 백업에서 복원할 수 있습니다. 새 스토리지 계정을 만들거나 기존 계정을 사용할 수 있습니다.
+* *S3 호환 오브젝트 스토리지를 백업 대상으로 사용*: 이제 StorageGRID 및 ONTAP S3 외에도 Wasabi 또는 MinIO 등 타사 S3 호환 오브젝트 스토리지에 온프레미스 ONTAP 볼륨을 백업할 수 있습니다. DataLock, 아카이빙 및 MetroCluster 구성은 S3 호환 오브젝트 스토리지에서 지원되지 않습니다.
+* *AWS 또는 Azure로 StorageGRID 아카이빙*: 이제 이전 StorageGRID 백업을 Amazon S3(S3 Glacier 또는 S3 Glacier Deep Archive) 또는 Azure Blob 스토리지로 계층화하여 저비용으로 장기간 보존할 수 있습니다.
+* *AWS PrivateLink 지원*: 이제 공용 S3 엔드포인트 대신 VPC 내의 프라이빗 S3 인터페이스 엔드포인트를 통해 Amazon S3로 백업 트래픽을 전송할 수 있습니다.
+* *Azure Private Link 지원*: NetApp Backup and Recovery는 이제 사용자가 선택한 서브넷의 스토리지 계정에 대한 Azure 프라이빗 엔드포인트를 생성하여 백업 트래픽이 프라이빗 네트워크 내에 유지되도록 할 수 있습니다.
+* *프록시 지원*: NetApp Backup and Recovery는 이제 NetApp Console 로컬 배포에서 구성한 프록시를 통해 클라우드 트래픽을 전송할 수 있습니다. 로그인 여부와 관계없이 명시적 프록시와 CA 인증서를 사용하여 TLS 트래픽을 검사하는 명시적 프록시가 지원됩니다. 투명 프록시는 지원되지 않습니다.
+* *ONTAP NFS 볼륨의 인덱스 카탈로그*: 이제 NetApp Console 로컬 배포 클러스터의 로컬 스토리지 대신 사용자가 선택한 ONTAP NFS 볼륨에 ONTAP Volumes Search & Restore에서 사용하는 인덱스 카탈로그를 저장할 수 있습니다.
+
+
+NetApp Console 로컬 배포에서는 Google Cloud Storage를 백업 대상으로 지원하지 않습니다.
+
+NetApp Console 로컬 배포에 대한 자세한 내용은  https://docs.netapp.com/us-en/console-local/["NetApp Console 로컬 배포 설명서"^]을(를) 참조하십시오.
+
+
+
+[[kubernetes-workloads-enhancement]]
+=== Kubernetes 워크로드 향상
+
+이번 릴리스에서 NetApp Backup and Recovery는 Kubernetes 워크로드에 다음과 같은 향상된 기능을 제공합니다:
+
+* *에어갭 리소스에 대한 GA 지원*: NetApp Console 로컬 배포에서 NetApp Backup and Recovery를 실행하는 경우 에어갭 Kubernetes 리소스를 탐색, 보호 및 복원할 수 있습니다. 이 기능은 더 이상 미리 보기 단계가 아니며 이번 릴리스에서 정식으로 제공됩니다.
+
+
+Kubernetes 워크로드 보호에 대한 자세한 내용은 https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["NetApp Backup and Recovery를 사용하여 Kubernetes 워크로드를 보호하는 방법에 대해 알아보십시오."^]을 참조하세요.
 
 
 
