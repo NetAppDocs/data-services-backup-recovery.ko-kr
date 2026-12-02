@@ -190,7 +190,7 @@ sidebar:
           url: "/br-use-hyperv-restore.html"
         - title: Hyper-V 파일 및 폴더 복원
           url: "/br-use-hyper-v-restore-guest-files-and-folders.html"
-    - title: Oracle Database 워크로드 보호(미리 보기)
+    - title: Oracle Database 워크로드를 보호합니다
       entries:
       - title: Oracle Database 워크로드 보호 개요
         url: "/br-use-oracle-protect-overview.html"
