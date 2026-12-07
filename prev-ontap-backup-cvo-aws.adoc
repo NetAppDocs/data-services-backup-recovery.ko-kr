@@ -48,7 +48,11 @@ NOTE: 백업 또는 복원 데이터 전송에 프라이빗 VPC 엔드포인트�
 
 NetApp Backup and Recovery PAYGO 라이선스의 경우 AWS Marketplace에서 Cloud Volumes ONTAP 및 NetApp Backup and Recovery 배포할 수 있는 콘솔 구독을 이용할 수 있습니다.  당신은 필요합니다 https://aws.amazon.com/marketplace/pp/prodview-oorxakq6lq7m4?sr=0-8&ref_=beagle&applicationId=AWSMPContessa["이 NetApp Console 구독을 구독하세요"^] NetApp Backup and Recovery 활성화하기 전에.  NetApp Backup and Recovery 대한 청구는 이 구독을 통해 이루어집니다.
 
-Cloud Volumes ONTAP 데이터와 온프레미스 ONTAP 데이터를 모두 백업할 수 있는 연간 계약의 경우 다음에서 구독해야 합니다. https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["AWS Marketplace 페이지"^] 그런 다음 https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["구독을 AWS 자격 증명과 연결합니다."^] .
+NetApp은 Cloud Volumes ONTAP 데이터와 온프레미스 데이터를 백업할 수 있는 두 가지 AWS Marketplace 배포 옵션을 제공합니다:
+
+* link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-onboard-cvo-aws-marketplace.html["AWS Marketplace의 독립형 상품 등록"]을(를) 통해 Cloud Volumes ONTAP을 배포하는 경우, 해당 라이선스를 구독에 별도로 사용할 수 있습니다. 두 개의 라이선스를 사용하려면 독립 실행형 라이선스를 Professional 플랜에서 Essentials 플랜으로 변환해야 합니다.
+* link:https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["NetApp Intelligent Services 목록"^]을(를) 사용하는 경우 해당 목록을 통해 구독하십시오 https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["구독을 AWS 자격 증명과 연결합니다."^]. 이 옵션을 사용하면 AWS 자격 증명에 하나의 라이선스만 연결할 수 있습니다.
+
 
 Cloud Volumes ONTAP과 NetApp Backup and Recovery를 묶어서 사용할 수 있는 연간 계약의 경우, Cloud Volumes ONTAP 시스템을 생성할 때 연간 계약을 설정해야 합니다. 이 옵션으로는 온프레미스 데이터를 백업할 수 없습니다.
 

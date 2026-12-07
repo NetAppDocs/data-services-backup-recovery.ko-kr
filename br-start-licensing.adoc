@@ -88,7 +88,14 @@ NetApp Backup and Recovery는 다양한 계약 기간 옵션으로 제공되는 
 
 * 연간 계약은 각 마켓플레이스에서 프라이빗 오퍼로 제공됩니다.
 * 연간 계약을 통해 Cloud Volumes ONTAP 데이터와 온프레미스 ONTAP 데이터를 모두 백업할 수 있습니다.
-* 마켓플레이스 페이지에서 연간 계약을 신청할 수 있습니다. 마켓플레이스 페이지에서 구독을 설정한 다음, 해당 구독을  https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["AWS"^],  https://docs.netapp.com/us-en/console-setup-admin/task-adding-azure-accounts.html#subscribe["Azure"^] 또는 GCP 자격 증명과 연결하십시오. 콘솔에서 AWS 자격 증명에 하나의 활성 구독만 할당할 수 있으므로, 이 연간 계약 구독을 사용하여 Cloud Volumes ONTAP 시스템 비용도 결제해야 한다는 점에 유의하십시오.
+* 마켓플레이스 페이지에서 연간 계약을 신청할 수 있습니다. 마켓플레이스 페이지에서 구독을 설정한 다음, 해당 구독을  https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["AWS"^],  https://docs.netapp.com/us-en/console-setup-admin/task-adding-azure-accounts.html#subscribe["Azure"^] 또는 GCP 자격 증명과 연결하십시오.
++
+** link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-onboard-cvo-aws-marketplace.html["AWS Marketplace의 독립형 상품 등록"]을(를) 통해 Cloud Volumes ONTAP을 배포하는 경우, 해당 라이선스를 구독에 별도로 사용할 수 있습니다. 독립 실행형 라이선스를 Professional 플랜에서 Essentials 플랜으로 변환해야 합니다. 자세한 내용은 link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-licensing-charging.html#essentials-packages["Essentials 패키지"^]을(를) 참조하십시오.
++
+독립형 목록을 사용하지 않는 경우, 이 연간 계약 구독을 사용하여 Cloud Volumes ONTAP 시스템 비용도 지불해야 합니다. 독립형 목록이 없으면 Console에서 AWS 자격 증명에 하나의 활성 구독만 할당할 수 있습니다.
+
+
+
 * "CVO Professional" 플랜을 구매하면 라이선스가 부여된 Cloud Volumes ONTAP 시스템에 대한 무제한 백업이 포함되며, 이러한 백업은 라이선스 용량에 포함되지 않습니다. 이 플랜은 온프레미스 ONTAP 데이터 또는 Freemium이나 Essentials 패키지를 통해 라이선스가 부여된 Cloud Volumes ONTAP 시스템의 백업을 지원하지 않습니다. Professional 패키지를 통해 라이선스가 부여된 Cloud Volumes ONTAP 시스템만 지원됩니다.
 +
 이 라이선스 옵션에 대한 자세한 내용은  https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-licensing.html["Cloud Volumes ONTAP 라이선싱 주제"^]을(를) 참조하십시오.
