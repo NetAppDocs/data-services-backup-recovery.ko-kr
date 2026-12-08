@@ -136,6 +136,8 @@ sidebar:
         url: "/br-use-vmware-protect-overview.html"
       - title: VMware 워크로드 알아보기
         url: "/br-use-vmware-discovery.html"
+      - title: VMware용 SnapCenter 플러그인에서 마이그레이션
+        url: "/br-use-vmware-migrate-scv.html"
       - title: VMware 보호 그룹 관리
         url: "/br-use-vmware-protection-groups.html"
       - title: VMware 백업 정책 관리

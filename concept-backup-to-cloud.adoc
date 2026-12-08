@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: concept-backup-to-cloud.html 
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
-summary: NetApp Backup and Recovery가 볼륨, 데이터베이스, 가상 머신 및 Kubernetes 애플리케이션을 포함한 ONTAP 워크로드를 보호하는 방법과 지원되는 대상, 라이선스 및 비용에 대해 알아보십시오. 
+summary: 지원 대상, 라이선스 및 비용을 포함하여 NetApp Backup and Recovery가 ONTAP 볼륨, 데이터베이스, 가상 머신 및 Kubernetes 애플리케이션을 보호하는 방법에 대해 알아보십시오. 
 ---
 = NetApp Backup and Recovery 에 대해 알아보세요
 :hardbreaks:
@@ -25,7 +25,7 @@ NetApp Backup and Recovery는 로컬 스냅샷, 복제 및 오브젝트 스토�
 [[what-you-can-do-with-netapp-backup-and-recovery]]
 == NetApp Backup and Recovery 로 할 수 있는 일
 
-NetApp Backup and Recovery 사용하면 다음 목표를 달성할 수 있습니다.
+NetApp Backup and Recovery를 사용하여 이러한 워크로드를 보호하고 복구하십시오:
 
 * * ONTAP 볼륨 워크로드*:
 +
@@ -185,7 +185,7 @@ link:br-start-licensing.html["라이센스 설정 방법 알아보기"].
 == 지원되는 워크로드, 시스템 및 백업 대상
 
 .지원되는 워크로드
-NetApp Backup and Recovery 다음과 같은 유형의 워크로드를 보호합니다.
+NetApp Backup and Recovery는 다음과 같은 유형의 워크로드를 보호합니다:
 
 * ONTAP 볼륨
 * 물리적 디스크와 VMFS 또는 NFS를 통해 VMware 가상 머신 디스크(VMDK)에 저장된 Microsoft SQL Server 인스턴스 및 데이터베이스
@@ -258,8 +258,8 @@ CAUTION: 클라우드 공급자 환경에서 직접 클라우드 백업 파일�
 [[terms-for-netapp-backup-and-recovery]]
 == NetApp Backup and Recovery 이용 약관
 
-보호와 관련된 용어를 이해하는 것이 도움이 될 수 있습니다.
+이러한 용어를 이해하면 워크로드를 보호하는 데 도움이 됩니다.
 
 * *보호*: NetApp Backup and Recovery 의 보호란 보호 정책을 사용하여 스냅샷과 변경 불가능한 백업이 다른 보안 도메인에 정기적으로 발생하도록 보장하는 것을 의미합니다.
-* *워크로드*: NetApp Backup and Recovery 의 워크로드에는 ONTAP 볼륨, Microsoft SQL Server 인스턴스 및 데이터베이스, VMware VM 및 데이터 저장소, Kubernetes 클러스터 및 애플리케이션이 포함될 수 있습니다.
+* *워크로드*: NetApp Backup and Recovery의 워크로드에는 ONTAP 볼륨, Microsoft SQL Server 인스턴스 및 데이터베이스, VMware VM 및 데이터스토어 또는 Kubernetes 클러스터 및 애플리케이션이 포함될 수 있습니다.
 
